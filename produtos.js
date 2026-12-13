@@ -1398,5 +1398,154 @@ const PRODUTOS = [
       material: "Prebiótico, Manteiga de Cacau e Óleo de Linhaça que se adaptam à sua pele.",
       beneficio: "Pele mais firme, ultramacia e perfumada com notas adocicadas de cereja e avelã."
     }
+  },
+
+  // ==================== LOTE 4 — SUPER OFERTAS +50% OFF ====================
+  {
+    id: "kit-unha-gel-construtor-cabine-uv-led-molde-f1",
+    nome: "Kit Unha em Gel Profissional Completo: Gel Construtor + Molde F1 + Lixa + Mini Cabine UV/LED",
+    categoria: "Acessórios",
+    subcategoria: "Unhas em Gel",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-81ztc-mkcu68fxgd8i8e.webp"
+    ],
+    precoAtual: 21.90,
+    desconto: 66,
+    nota: 4.9,
+    vendas: "+3 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/9AQwL5Nf3k",
+    detalhes: {
+      tamanhoLabel: "Kit completo",
+      tamanho: "Inclui Gel Construtor, Moldes F1 reutilizáveis, Lixa Banana e Mini Cabine UV/LED USB.",
+      materialLabel: "Secagem rápida",
+      material: "Cabine bivolt USB portátil que catalisa gel, polygel e top coat em segundos.",
+      beneficio: "Alongamento de unhas com acabamento de salão sem sair de casa."
+    }
+  },
+  {
+    id: "bastao-contorno-iluminador-facial-2-em-1",
+    nome: "Bastão de Contorno e Iluminador Facial Cremoso 2 em 1 Ponta Dupla Fácil Esfumado",
+    categoria: "Maquiagem",
+    subcategoria: "Contorno & Luz",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/d7ab25fc863c6939cece75c302d3174e.webp"
+    ],
+    precoAtual: 9.99,
+    desconto: 65,
+    nota: 4.9,
+    vendas: "+1 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/9fNCwCcQb6",
+    detalhes: {
+      tamanhoLabel: "Praticidade 2 em 1",
+      tamanho: "Stick duplo: uma ponta para contorno/bronzer e outra ponta iluminadora/corretiva.",
+      materialLabel: "Textura cremosa",
+      material: "Desliza suavemente sobre a base sem abrir buracos e esfuma com esponja ou pincel.",
+      beneficio: "Esculpe e ilumina os traços do rosto em menos de 1 minuto."
+    }
+  },
+  {
+    id: "caneta-delineadora-carimbo-gatinho-ponta-dupla",
+    nome: "Caneta Delineadora Carimbo Gatinho Ponta Dupla à Prova d'Água Longa Duração",
+    categoria: "Maquiagem",
+    subcategoria: "Delineado Fácil",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/cn-11134207-820l4-mvl4tc7dvf9ge9.webp"
+    ],
+    precoAtual: 22.99,
+    desconto: 62,
+    nota: 4.9,
+    vendas: "+3 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/1qeLbimGne",
+    detalhes: {
+      tamanhoLabel: "Ponta dupla",
+      tamanho: "De um lado carimbo triangular para o puxadinho gatinho; do outro caneta fina.",
+      materialLabel: "Resistência",
+      material: "Pigmento ultra preto à prova d'água, suor e lágrimas que não borra.",
+      beneficio: "Delineado gatinho simétrico e certeiro em segundos, mesmo para iniciantes."
+    }
+  },
+  {
+    id: "espelho-led-mesa-touch-recarregavel-maquiagem",
+    nome: "Espelho de Mesa com Luz LED Touch Recarregável USB 3 Tons de Luz e Porta-Joias",
+    categoria: "Acessórios",
+    subcategoria: "Bancada & Make",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-820ma-mrlapvkd3yti9c.webp"
+    ],
+    precoAtual: 24.98,
+    desconto: 59,
+    nota: 4.9,
+    vendas: "+800 vendidos",
+    linkShopee: "https://s.shopee.com.br/50bNNVFMrt",
+    detalhes: {
+      tamanhoLabel: "Iluminação 3 tons",
+      tamanho: "Luz fria, neutra e quente com ajuste de intensidade por toque na tela e rotação.",
+      materialLabel: "Bateria sem fio",
+      material: "Recarregável via cabo USB incluso + base organizadora para batons e acessórios.",
+      beneficio: "Iluminação frontal perfeita sem sombras para acertar o tom da base e o esfumado."
+    }
+  },
+  {
+    id: "kit-massagem-facial-rolo-jade-gua-sha-escova",
+    nome: "Kit Massagem Facial Drenagem Linfática: Rolo de Pedra Jade + Gua Sha + Pincel Silicone",
+    categoria: "Acessórios",
+    subcategoria: "Massagem Facial",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-820lz-moztq380cxdy86.webp"
+    ],
+    precoAtual: 29.99,
+    desconto: 57,
+    nota: 4.9,
+    vendas: "+1 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/907W8oebh4",
+    detalhes: {
+      tamanhoLabel: "Conteúdo do kit",
+      tamanho: "1 Rolo Facial Duplo de Jade + 1 Pedra Gua Sha + 1 Espátula Aplicadora de Máscara.",
+      materialLabel: "Toque geladinho",
+      material: "Pedra polida natural que pode ser guardada na geladeira para potencializar o efeito.",
+      beneficio: "Desincha o rosto pela manhã, alivia tensão mandibular e melhora a absorção de séruns."
+    }
+  },
+  {
+    id: "kit-tiara-nuvem-skincare-munhequeiras-atoalhadas",
+    nome: "Kit Skincare 4 Peças: Tiara Nuvem Fofinha + Par de Munhequeiras Atoalhadas + Presilha Flor",
+    categoria: "Acessórios",
+    subcategoria: "Rotina Skincare",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/sg-11134201-8259q-msls4bt9id54b2.webp"
+    ],
+    precoAtual: 15.99,
+    desconto: 52,
+    nota: 4.9,
+    vendas: "+500 vendidos",
+    linkShopee: "https://s.shopee.com.br/50bNNOIKiQ",
+    detalhes: {
+      tamanhoLabel: "Conteúdo do kit",
+      tamanho: "1 Tiara Nuvem acolchoada + 2 Munhequeiras absorventes + 1 Presilha de Flor.",
+      materialLabel: "Conforto",
+      material: "Microfibra atoalhada ultramacia que não aperta a cabeça e absorve a água.",
+      beneficio: "Protege o cabelo ao lavar o rosto e impede que a água escorra pelos braços na pia."
+    }
+  },
+  {
+    id: "oil-tint-labial-bt-coca-cola-bruna-tavares",
+    nome: "Oil Tint Labial Hidratante Coleção BT Coca-Cola — Bruna Tavares",
+    categoria: "Maquiagem",
+    subcategoria: "Lábios Premium",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/sg-11134201-8260p-mlw8fmxkwkjpc6.webp"
+    ],
+    precoAtual: 34.99,
+    desconto: 50,
+    nota: 4.9,
+    vendas: "+700 vendidos",
+    linkShopee: "https://s.shopee.com.br/3VmZapJ7wM",
+    detalhes: {
+      tamanhoLabel: "Edição especial",
+      tamanho: "Embalagem colecionável oficial Bruna Tavares + Coca-Cola.",
+      materialLabel: "Lip Oil + Tint",
+      material: "Combina brilho espelhado de óleo nutritivo com pigmento tint que tinge suavemente.",
+      beneficio: "Lábios super tratados, brilhantes e com corzinha saudável mesmo após o brilho sair."
+    }
   }
 ];
