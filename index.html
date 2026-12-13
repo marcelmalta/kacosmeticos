@@ -274,12 +274,107 @@
   </div>
 
   <!-- Lista de produtos editável -->
-  <script src="produtos.js?v=2"></script>
+  <script src="produtos.js?v=3"></script>
 
   <!-- Lógica da vitrine e do modal de link direto -->
   <script>
     (function () {
-      const listaProdutos = Array.isArray(window.PRODUTOS) ? window.PRODUTOS : (typeof PRODUTOS !== "undefined" ? PRODUTOS : []);
+      const listaProdutosBruta = Array.isArray(window.PRODUTOS) ? window.PRODUTOS : (typeof PRODUTOS !== "undefined" ? PRODUTOS : []);
+
+      // Sistema automático anti-duplicidade (ID, link Shopee, hash da foto Shopee e similaridade de título)
+      function extrairAssinaturaImagem(url) {
+        const limpo = String(url || "").trim().toLowerCase();
+        if (!limpo || limpo.indexOf("data:") === 0) return "";
+        const semQuery = limpo.split("?")[0].split("@")[0];
+        const partes = semQuery.split("/");
+        const arquivo = (partes[partes.length - 1] || "").replace(/_tn(?=\.|$)/, "").replace(/\.(webp|jpg|jpeg|png)$/i, "");
+        return arquivo.length >= 10 ? arquivo : semQuery;
+      }
+
+      function extrairTokensTitulo(nome) {
+        const stop = { de: 1, da: 1, do: 1, das: 1, dos: 1, para: 1, com: 1, sem: 1, em: 1, por: 1, e: 1, ou: 1, kit: 1 };
+        return String(nome || "")
+          .toLowerCase()
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "")
+          .replace(/[^a-z0-9\s]/g, " ")
+          .split(/\s+/)
+          .filter(function (t) { return t.length >= 2 && !stop[t]; });
+      }
+
+      function titulosEquivalentes(tokensA, tokensB) {
+        if (tokensA.length < 3 || tokensB.length < 3) return false;
+        const setB = {};
+        tokensB.forEach(function (t) { setB[t] = true; });
+        let comuns = 0;
+        const vistosA = {};
+        let unicosA = 0;
+        tokensA.forEach(function (t) {
+          if (!vistosA[t]) {
+            vistosA[t] = true;
+            unicosA++;
+            if (setB[t]) comuns++;
+          }
+        });
+        const unicosB = Object.keys(setB).length;
+        const uniao = unicosA + unicosB - comuns;
+        return uniao > 0 && (comuns / uniao) >= 0.78;
+      }
+
+      function deduplicarProdutos(lista) {
+        const idsVistos = {};
+        const linksVistos = {};
+        const imgsVistas = {};
+        const titulosVistos = {};
+        const tokensAceitos = [];
+        const resultado = [];
+
+        lista.forEach(function (item, idx) {
+          if (!item || typeof item !== "object") return;
+          const idNorm = String(item.id || "").trim().toLowerCase();
+          const linkNorm = String(item.linkShopee || "").trim().split("?")[0].replace(/\/+$/, "").toLowerCase();
+          const primeiraImg = Array.isArray(item.imagens) && item.imagens.length > 0 ? item.imagens[0] : item.imagem;
+          const imgKey = extrairAssinaturaImagem(primeiraImg);
+          const tokens = extrairTokensTitulo(item.nome);
+          const tituloChave = tokens.slice().sort().join(" ");
+
+          let motivo = "";
+          if (idNorm && idsVistos[idNorm]) {
+            motivo = "ID repetido (" + idNorm + ")";
+          } else if (linkNorm && linkNorm !== "https://shopee.com.br" && linksVistos[linkNorm]) {
+            motivo = "Link Shopee repetido (" + linkNorm + ")";
+          } else if (imgKey && imgsVistas[imgKey]) {
+            motivo = "Mesma imagem de produto (" + imgKey + ")";
+          } else if (tituloChave && titulosVistos[tituloChave]) {
+            motivo = "Título idêntico";
+          } else {
+            for (let i = 0; i < tokensAceitos.length; i++) {
+              if (titulosEquivalentes(tokens, tokensAceitos[i].tokens)) {
+                motivo = "Produto equivalente a '" + tokensAceitos[i].nome + "'";
+                break;
+              }
+            }
+          }
+
+          if (motivo) {
+            if (window.console && console.warn) {
+              console.warn("[KA Cosméticos] Produto duplicado ignorado na posição " + idx + " (" + (item.nome || idNorm) + "): " + motivo);
+            }
+            return;
+          }
+
+          if (idNorm) idsVistos[idNorm] = true;
+          if (linkNorm && linkNorm !== "https://shopee.com.br") linksVistos[linkNorm] = true;
+          if (imgKey) imgsVistas[imgKey] = true;
+          if (tituloChave) titulosVistos[tituloChave] = true;
+          tokensAceitos.push({ nome: item.nome || idNorm, tokens: tokens });
+          resultado.push(item);
+        });
+
+        return resultado;
+      }
+
+      const listaProdutos = deduplicarProdutos(listaProdutosBruta);
 
       const FALLBACK_IMAGE = "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">' +

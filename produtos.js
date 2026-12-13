@@ -535,5 +535,427 @@ const PRODUTOS = [
       material: "Espuma hidrofílica livre de látex, super macia e lavável.",
       beneficio: "Aplica base, corretivo e pó solto com efeito natural segunda pele sem marcas."
     }
+  },
+
+  // ==================== LOTE 2 — NOVOS ACHADINHOS (20 ITENS) ====================
+  {
+    id: "po-translucido-solto-boca-rosa-payot",
+    nome: "Pó Translúcido Facial Solto Boca Rosa Beauty by Payot Acabamento Aveludado",
+    categoria: "Maquiagem",
+    subcategoria: "Pele & Selagem",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-81z1k-mea4bw2fdeyq6f.webp"
+    ],
+    precoAtual: 17.99,
+    desconto: 78,
+    nota: 4.9,
+    vendas: "+20 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/7VIi8TzH1k",
+    detalhes: {
+      tamanhoLabel: "Acabamento",
+      tamanho: "Pó solto ultrafino que sela a maquiagem sem estourar no flash.",
+      materialLabel: "Indicação",
+      material: "Disfarça poros e linhas finas, controlando o brilho ao longo do dia.",
+      beneficio: "Deixa a pele com toque de seda e aumenta muito a durabilidade da base e corretivo."
+    }
+  },
+  {
+    id: "base-liquida-melu-ruby-rose-rr872",
+    nome: "Base Líquida Facial Melu by Ruby Rose Cobertura Média Matte Confortável",
+    categoria: "Maquiagem",
+    subcategoria: "Pele",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-7r98o-lmhimjpug2ra31.webp"
+    ],
+    precoAtual: 10.00,
+    desconto: 66,
+    nota: 4.8,
+    vendas: "+10 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/6fjb8tuvYz",
+    detalhes: {
+      tamanhoLabel: "Modelo",
+      tamanho: "Bisnaga prática RR872 com ampla cartela de tons para todos os subtons de pele.",
+      materialLabel: "Fórmula",
+      material: "Enriquecida com Extrato de Chá Verde, Manteiga de Cacau e Aloe Vera.",
+      beneficio: "Uniformiza a pele com efeito matte natural sem craquelar nem ressecar."
+    }
+  },
+  {
+    id: "corretivo-liquido-flawless-ruby-rose",
+    nome: "Corretivo Líquido Facial Flawless Collection Alta Cobertura — Ruby Rose",
+    categoria: "Maquiagem",
+    subcategoria: "Correção & Iluminação",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-7r98o-m3c04ijcscadac.webp"
+    ],
+    precoAtual: 10.99,
+    desconto: 63,
+    nota: 4.9,
+    vendas: "+3 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/20xlaKH5m2",
+    detalhes: {
+      tamanhoLabel: "Aplicador",
+      tamanho: "Pincel doe-foot preciso ideal para olheiras, manchinhas e contorno.",
+      materialLabel: "Textura",
+      material: "Fluida de secagem equilibrada que permite construir camadas sem marcar linhas.",
+      beneficio: "Cobre olheiras profundas e ilumina o centro do rosto com acabamento impecável."
+    }
+  },
+  {
+    id: "blush-compacto-natural-flush-silk-skin-ruby-rose",
+    nome: "Blush Compacto Natural Flush Linha Silk Skin Alta Pigmentação — Ruby Rose",
+    categoria: "Maquiagem",
+    subcategoria: "Blush",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/sg-11134201-8262i-mjizvrage8038f.webp"
+    ],
+    precoAtual: 17.59,
+    desconto: 41,
+    nota: 5.0,
+    vendas: "+5 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/5AunMFtPTP",
+    detalhes: {
+      tamanhoLabel: "Linha",
+      tamanho: "Estojo compacto Silk Skin com cores coringas que valorizam qualquer maquiagem.",
+      materialLabel: "Textura",
+      material: "Pó micronizado aveludado que esfuma facilmente sem manchar a base.",
+      beneficio: "Efeito corado saudável imediato com longa fixação na pele."
+    }
+  },
+  {
+    id: "dr-althea-345-relief-cream-kbeauty",
+    nome: "Dr. Althea 345 Relief Cream / 147 Barrier Cream Hidratante Reparador Coreano 50ml",
+    categoria: "Skincare",
+    subcategoria: "K-Beauty Reparador",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/sg-11134207-825aq-mv5lwbhuyj9ld9.webp"
+    ],
+    precoAtual: 58.99,
+    desconto: 79,
+    nota: 5.0,
+    vendas: "+3 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/7KzHwPXql1",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Bisnaga de 50ml — um dos hidratantes coreanos mais virais do mundo.",
+      materialLabel: "Fórmula K-Beauty",
+      material: "Niacinamida, Pantenol, Resveratrol e Ceramidas calmantes de rápida absorção.",
+      beneficio: "Acalma vermelhidão, recupera a barreira cutânea e cuida de marcas pós-acne."
+    }
+  },
+  {
+    id: "agua-micelar-loreal-paris-5-em-1-400ml",
+    nome: "Água Micelar Purificante 5 em 1 L'Oréal Paris Dermo Expertise 400ml",
+    categoria: "Skincare",
+    subcategoria: "Demaquilante & Limpeza",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-820le-mpjh74cnm9dt6f.webp"
+    ],
+    precoAtual: 35.90,
+    desconto: 51,
+    nota: 5.0,
+    vendas: "+1 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/9V3mWHjcFq",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco grande econômico de 400ml que rende até 200 aplicações.",
+      materialLabel: "Ação 5 em 1",
+      material: "Limpa, demaquila, purifica, suaviza e reequilibra — oil-free e sem enxágue.",
+      beneficio: "Remove maquiagem do rosto, olhos e lábios sem agredir nem deixar resíduo oleoso."
+    }
+  },
+  {
+    id: "serum-principia-niacinamida-10-zinco-nc10",
+    nome: "Sérum Facial Principia NC-10 com 10% Niacinamida + 1% Zinco PCA Antioleosidade",
+    categoria: "Skincare",
+    subcategoria: "Sérum Antioleosidade",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-81z1k-miajsqf4sgsm59.webp"
+    ],
+    precoAtual: 59.15,
+    desconto: 9,
+    nota: 4.9,
+    vendas: "+80 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/6L6kkWcruJ",
+    detalhes: {
+      tamanhoLabel: "Apresentação",
+      tamanho: "Frasco conta-gotas de 30ml para uso diário de manhã e à noite.",
+      materialLabel: "Ativos concentrados",
+      material: "10% de Niacinamida pura + 1% de Zinco PCA controlador de sebo.",
+      beneficio: "Reduz cravos, espinhas, poros dilatados e uniformiza manchas escuras de acne."
+    }
+  },
+  {
+    id: "calming-cream-hidratante-facial-creamy-40g",
+    nome: "Gel Creme Hidratante Calmante Facial Calming Cream — Creamy Skincare 40g",
+    categoria: "Skincare",
+    subcategoria: "Hidratação Facial",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-81z1k-mfbh51pwluyudd.webp"
+    ],
+    precoAtual: 49.99,
+    desconto: 18,
+    nota: 5.0,
+    vendas: "+40 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/9fNCihGASL",
+    detalhes: {
+      tamanhoLabel: "Peso líquido",
+      tamanho: "Bisnaga airless de 40g com textura gel-creme ultraleve.",
+      materialLabel: "Indicação",
+      material: "Perfeito para peles sensíveis, oleosas ou em uso de ácidos e retinoides.",
+      beneficio: "Alívio imediato da sensibilidade, hidratação leve sem pesar e reforço da barreira da pele."
+    }
+  },
+  {
+    id: "kit-celebridades-lola-cosmetics-3-mascaras",
+    nome: "Kit Celebridades Lola Cosmetics Original — Danos Vorazes + Rapunzel + Morte Súbita",
+    categoria: "Cabelos",
+    subcategoria: "Cronograma Lola",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/sg-11134201-8257y-mvw0ds14rvgq08.webp"
+    ],
+    precoAtual: 44.90,
+    desconto: 44,
+    nota: 4.9,
+    vendas: "+10 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/5fr3xNZ3Yb",
+    detalhes: {
+      tamanhoLabel: "Conteúdo do kit",
+      tamanho: "3 máscaras icônicas Lola de 100g cada: Morte Súbita, Rapunzel e Danos Vorazes.",
+      materialLabel: "Fórmula vegana",
+      material: "100% vegano, cruelty-free e liberado para técnicas Low/No Poo.",
+      beneficio: "Cronograma completo das 3 linhas mais amadas da Lola com perfume incrível."
+    }
+  },
+  {
+    id: "oleo-extraordinario-elseve-loreal-100ml",
+    nome: "Óleo Capilar Finalizador Elseve Óleo Extraordinário Antifrizz Térmico L'Oréal 100ml",
+    categoria: "Cabelos",
+    subcategoria: "Óleo Finalizador",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-820m1-mvnjz2y8ei9s55.webp"
+    ],
+    precoAtual: 36.90,
+    desconto: 39,
+    nota: 4.9,
+    vendas: "+70 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/AUwJiQYcAi",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco pump de 100ml que dura meses mesmo usando todos os dias.",
+      materialLabel: "Proteção térmica",
+      material: "Combinação de 6 óleos de flores preciosas com proteção térmica até 230°C.",
+      beneficio: "Nutre, controla o frizz instantaneamente e dá brilho espelhado sem pesar nos fios."
+    }
+  },
+  {
+    id: "mascara-efeito-teia-elseve-collagen-lifter-300g",
+    nome: "Máscara Tratamento Efeito Teia Resgate de Massa Elseve Collagen Lifter L'Oréal 300g",
+    categoria: "Cabelos",
+    subcategoria: "Reconstrução & Massa",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-820lh-mpmhn5d8dh4z68.webp"
+    ],
+    precoAtual: 31.90,
+    desconto: 26,
+    nota: 4.9,
+    vendas: "+30 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/5qAU9r7qFQ",
+    detalhes: {
+      tamanhoLabel: "Peso líquido",
+      tamanho: "Pote de 300g com textura efeito teia de alta aderência aos fios.",
+      materialLabel: "Ativo principal",
+      material: "Peptídeos de Colágeno Vegetal que encorpam cabelos finos e fragilizados.",
+      beneficio: "Devolve massa capilar, volume saudável, maciez e movimento desde o primeiro uso."
+    }
+  },
+  {
+    id: "oleo-reparador-lola-danos-vorazes-50ml",
+    nome: "Óleo Capilar Reparador Lola Cosmetics Danos Vorazes Antifrizz Brilho Intenso 50ml",
+    categoria: "Cabelos",
+    subcategoria: "Reparação de Pontas",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/sg-11134201-7rcfc-ls1gld6cdfeoe3.webp"
+    ],
+    precoAtual: 22.41,
+    desconto: 10,
+    nota: 4.9,
+    vendas: "+10 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/2LabzFuTaB",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco de 50ml compacto e concentrado.",
+      materialLabel: "Ativos",
+      material: "Complexo Probiótico + Cannabinoid Active System (CBA) vegano.",
+      beneficio: "Repara a cutícula de fios danificados por química ou calor e alinha as pontas."
+    }
+  },
+  {
+    id: "kit-body-splash-arabe-60ml-shakan-coroa",
+    nome: "Body Splash Feminino Perfumaria Árabe Luxo 60ml — Coleção Coroa Oriental",
+    categoria: "Perfumaria",
+    subcategoria: "Perfumaria Árabe",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-820m3-mpnvskafmdc004.webp"
+    ],
+    precoAtual: 17.90,
+    desconto: 75,
+    nota: 4.6,
+    vendas: "+8 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/4fyWlkFsJd",
+    detalhes: {
+      tamanhoLabel: "Apresentação",
+      tamanho: "Frasco de 60ml com tampa coroa colecionável ideal para levar na bolsa.",
+      materialLabel: "Fragrâncias",
+      material: "Versões inspiradas nos maiores sucessos árabes (Amber, Sereia, Rubi e Ametysta).",
+      beneficio: "Perfume envolvente e sofisticado para reaplicar sempre que quiser ao longo do dia."
+    }
+  },
+  {
+    id: "body-splash-arabe-amber-royale-primacial",
+    nome: "Body Splash Feminino Árabe Amber Royale 100ml — Primacial Perfume Oriental",
+    categoria: "Perfumaria",
+    subcategoria: "Oriental Âmbar",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-820lk-mukoqlfbx98j53.webp"
+    ],
+    precoAtual: 24.90,
+    desconto: 38,
+    nota: 4.8,
+    vendas: "+8 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/115EP0hAfF",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco spray de 100ml da linha árabe Primacial.",
+      materialLabel: "Família olfativa",
+      material: "Oriental Ambarado quente, elegante e marcante.",
+      beneficio: "Excelente fixação na pele com aroma luxuoso ideal para tardes e noites especiais."
+    }
+  },
+  {
+    id: "body-splash-ciclo-kiss-feminino-200ml",
+    nome: "Body Splash Feminino Ciclo Cosméticos Kiss 200ml Fragrância Marcante e Sedutora",
+    categoria: "Perfumaria",
+    subcategoria: "Body Splash",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/sg-11134201-8259e-mq202z5e3a4t31.webp"
+    ],
+    precoAtual: 30.93,
+    desconto: 38,
+    nota: 4.9,
+    vendas: "+5 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/6VQAx9U9g0",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco de 200ml da consagrada linha Kiss da Ciclo Cosméticos.",
+      materialLabel: "Família olfativa",
+      material: "Floral Oriental com notas de amêndoa, cassia, jasmim, tuberosa e cacau.",
+      beneficio: "Um dos body splashes nacionais mais elogiados pela projeção digna de perfume."
+    }
+  },
+  {
+    id: "esfoliante-antifoliculite-qbumbum-poran-200g",
+    nome: "Esfoliante Corporal Combate Foliculite Pele Lisinha e Macia Q BumBum Porán 200g",
+    categoria: "Corpo & Banho",
+    subcategoria: "Tratamento Corporal",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-820m8-mlgfm9a96v470c.webp"
+    ],
+    precoAtual: 18.99,
+    desconto: 62,
+    nota: 4.9,
+    vendas: "+500 vendidos",
+    linkShopee: "https://s.shopee.com.br/AAJTJxeykg",
+    detalhes: {
+      tamanhoLabel: "Peso líquido",
+      tamanho: "Pote de 200g focado em glúteos, coxas e áreas propensas à foliculite.",
+      materialLabel: "Ação renovadora",
+      material: "Esfoliação eficaz combinada com ativos calmantes e hidratantes.",
+      beneficio: "Ajuda a desobstruir poros, prevenir bolinhas e deixar a pele super macia."
+    }
+  },
+  {
+    id: "nivea-locao-hidratante-corporal-milk-400ml",
+    nome: "Loção Deo-Hidratante Corporal NIVEA Milk Hidratação Profunda 48h 400ml",
+    categoria: "Corpo & Banho",
+    subcategoria: "Hidratação Intensa",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-820lc-mvd9qf2oa3gi73.webp"
+    ],
+    precoAtual: 21.81,
+    desconto: 32,
+    nota: 4.9,
+    vendas: "+60 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/BW7PYD2qW",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Embalagem grande de 400ml para uso diário em todo o corpo.",
+      materialLabel: "Fórmula clássica",
+      material: "Sérum de Hidratação Profunda com 2x mais Óleo de Amêndoas puro.",
+      beneficio: "Elimina o aspecto esbranquiçado de pele seca e nutre intensamente por 48 horas."
+    }
+  },
+  {
+    id: "nivea-sabonete-liquido-oleo-de-banho-200ml",
+    nome: "Sabonete Líquido Corporal NIVEA Óleo de Banho com 55% de Óleos Naturais 200ml",
+    categoria: "Corpo & Banho",
+    subcategoria: "Óleo de Banho",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-820l4-mvvvvipc27sz33.webp"
+    ],
+    precoAtual: 34.90,
+    desconto: 22,
+    nota: 4.9,
+    vendas: "+50 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/AUwJibq24I",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco de 200ml que se transforma em espuma cremosa em contato com a água.",
+      materialLabel: "Composição",
+      material: "55% de óleos naturais nutritivos — substitui o sabonete comum hidratando no chuveiro.",
+      beneficio: "Deixa a pele acetinada, macia e protegida contra o ressecamento da água quente."
+    }
+  },
+  {
+    id: "kit-escova-raquete-escova-magica-touca-cetim",
+    nome: "Kit Capilar Antifrizz: Escova Raquete Curvada + Escova Mágica + Touca de Cetim",
+    categoria: "Acessórios",
+    subcategoria: "Cuidado Capilar",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-820lv-mqxjra1gjkskae.webp"
+    ],
+    precoAtual: 12.99,
+    desconto: 57,
+    nota: 4.9,
+    vendas: "+10 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/5AunMqZzni",
+    detalhes: {
+      tamanhoLabel: "Conteúdo do kit",
+      tamanho: "3 peças essenciais: 1 Escova Raquete Ventilada + 1 Escova Desembaraçadora + 1 Touca de Cetim.",
+      materialLabel: "Benefício antifrizz",
+      material: "Cerdas flexíveis que não quebram os fios + cetim macio que preserva a hidratação à noite.",
+      beneficio: "Desembaraça sem dor no banho e mantém escova ou cachos alinhados ao acordar."
+    }
+  },
+  {
+    id: "kit-cutelaria-profissional-alicate-espatula-inox",
+    nome: "Kit 3 Peças Cutelaria Manicure Profissional Alicate Afiado + Espátula + Palito Inox",
+    categoria: "Acessórios",
+    subcategoria: "Unhas & Manicure",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/sg-11134201-8257t-mwknnpn11wjs15.webp"
+    ],
+    precoAtual: 21.90,
+    desconto: 27,
+    nota: 4.8,
+    vendas: "+30 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/BW7PgwYNK",
+    detalhes: {
+      tamanhoLabel: "Conteúdo do kit",
+      tamanho: "1 Alicate de Cutícula + 1 Espátula Dupla Empurradora + 1 Palito Limpador.",
+      materialLabel: "Material",
+      material: "100% Aço Inoxidável cirúrgico esterilizável em estufa ou autoclave.",
+      beneficio: "Corte preciso, cabo antideslizante ergonômico e durabilidade profissional."
+    }
   }
 ];
