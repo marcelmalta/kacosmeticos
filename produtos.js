@@ -957,5 +957,446 @@ const PRODUTOS = [
       material: "100% Aço Inoxidável cirúrgico esterilizável em estufa ou autoclave.",
       beneficio: "Corte preciso, cabo antideslizante ergonômico e durabilidade profissional."
     }
+  },
+
+  // ==================== LOTE 3 — EXPANSÃO DE CATÁLOGO ====================
+  {
+    id: "bruma-facial-fixadora-matte-lady-beauty-130ml",
+    nome: "Bruma Facial Fixadora de Maquiagem Matte Hidratante 130ml — Lady Beauty",
+    categoria: "Maquiagem",
+    subcategoria: "Fixação & Preparação",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/sg-11134201-7rdwz-lxcve64ks37s75.webp"
+    ],
+    precoAtual: 13.90,
+    desconto: 33,
+    nota: 4.8,
+    vendas: "+6 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/40iq1VVkIo",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco spray de névoa suave com 130ml para usar antes e depois da make.",
+      materialLabel: "Acabamento",
+      material: "Efeito matte confortável que tira o aspecto pesado de pó da pele.",
+      beneficio: "Prolonga a fixação da maquiagem por horas mantendo a pele fresca e hidratada."
+    }
+  },
+  {
+    id: "paleta-multifuncional-ruby-rose-honor-glass-glam",
+    nome: "Paleta Multifuncional Ruby Rose Honor Glass Glam Selection Blush, Iluminador e Sombra",
+    categoria: "Maquiagem",
+    subcategoria: "Rosto & Olhos",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/sg-11134201-82595-mqhs8edl28e9f1.webp"
+    ],
+    precoAtual: 20.69,
+    desconto: 15,
+    nota: 4.9,
+    vendas: "+3 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/7AfrnNrkGY",
+    detalhes: {
+      tamanhoLabel: "Versatilidade 3 em 1",
+      tamanho: "Estojo completo reunindo tons de blush, iluminador espelhado e sombras.",
+      materialLabel: "Textura",
+      material: "Partículas ultrafinas de brilho sofisticado e fácil esfumado.",
+      beneficio: "Praticidade total para criar uma make iluminada inteira com uma única paleta."
+    }
+  },
+  {
+    id: "batom-liquido-lip-matte-latika",
+    nome: "Batom Líquido Lip Matte Longa Duração Alta Cobertura — Latika",
+    categoria: "Maquiagem",
+    subcategoria: "Lábios",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/5708b0115178fc95a7d8c3567702c6aa.webp"
+    ],
+    precoAtual: 22.90,
+    desconto: 23,
+    nota: 4.9,
+    vendas: "+8 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/8VBFNtKWBo",
+    detalhes: {
+      tamanhoLabel: "Acabamento",
+      tamanho: "Batom líquido matte clássico da Latika com aplicador de precisão.",
+      materialLabel: "Conforto labial",
+      material: "Seca sem craquelar, não transfere facilmente e mantém os lábios macios.",
+      beneficio: "Cor intensa e uniforme em uma única camada para durar o dia todo."
+    }
+  },
+  {
+    id: "gel-sobrancelhas-super-fluff-btwo-b",
+    nome: "Gel Modelador de Sobrancelhas B.TWO.B Super Fluff com Pente Aplicador Alta Fixação",
+    categoria: "Maquiagem",
+    subcategoria: "Sobrancelhas",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-820l9-mw9rrzdtkd1ed5.webp"
+    ],
+    precoAtual: 40.59,
+    desconto: 42,
+    nota: 4.8,
+    vendas: "+9 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/5VXdoRqJzJ",
+    detalhes: {
+      tamanhoLabel: "Acessório incluso",
+      tamanho: "Acompanha aplicador pente duplo para alinhar e laminar os fios.",
+      materialLabel: "Fórmula incolor",
+      material: "Gel transparente de alta fixação que não deixa resíduos brancos.",
+      beneficio: "Efeito brow lamination natural mantendo as sobrancelhas penteadas o dia inteiro."
+    }
+  },
+  {
+    id: "adesivo-secativo-espinhas-hidrocoloide-invisivel",
+    nome: "Kit Adesivos Secativos de Espinha Hidrocoloide Invisível Dia e Noite Antiacne",
+    categoria: "Skincare",
+    subcategoria: "Antiacne Pontual",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-820m8-mqi5cfbuigw3a1.webp"
+    ],
+    precoAtual: 6.99,
+    desconto: 50,
+    nota: 4.7,
+    vendas: "+9 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/4fyWp2m04M",
+    detalhes: {
+      tamanhoLabel: "Apresentação",
+      tamanho: "Cartelas com adesivos redondos ultrafinos em diferentes diâmetros.",
+      materialLabel: "Tecnologia",
+      material: "Curativo hidrocoloide translúcido que absorve a secreção e aceita maquiagem por cima.",
+      beneficio: "Acelera a cicatrização da espinha da noite para o dia e evita cutucar ou manchar."
+    }
+  },
+  {
+    id: "hidratante-facial-neutrogena-hydro-boost-50g",
+    nome: "Hidratante Facial Neutrogena Hydro Boost Water Gel com Ácido Hialurônico 50g",
+    categoria: "Skincare",
+    subcategoria: "Hidratação Oil-Free",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/sg-11134201-7repa-m2vd73pmy0rre3.webp"
+    ],
+    precoAtual: 54.99,
+    desconto: 38,
+    nota: 4.9,
+    vendas: "+10 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/70MRbDokDq",
+    detalhes: {
+      tamanhoLabel: "Peso líquido",
+      tamanho: "Pote de 50g com textura gel refrescante de absorção imediata.",
+      materialLabel: "Fórmula dermatológica",
+      material: "Ácido Hialurônico 100% oil-free e não comedogênico.",
+      beneficio: "Renova os níveis de água da pele por 48h sem obstruir os poros nem dar brilho excessivo."
+    }
+  },
+  {
+    id: "serum-principia-vitamina-c-vc10-30ml",
+    nome: "Sérum Facial Antioxidante Principia VC-10 com 10% Vitamina C + Ácido Ferúlico 30ml",
+    categoria: "Skincare",
+    subcategoria: "Antioxidante & Viço",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-81z1k-mibovvs629s2e2.webp"
+    ],
+    precoAtual: 69.16,
+    desconto: 9,
+    nota: 4.9,
+    vendas: "+70 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/2gDSRHztbH",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco âmbar conta-gotas de 30ml ideal para usar antes do protetor solar.",
+      materialLabel: "Ativos",
+      material: "10% de Vitamina C estabilizada + 0,5% de Ácido Ferúlico potencializador.",
+      beneficio: "Ilumina a pele, combate radicais livres, suaviza manchas e estimula firmeza."
+    }
+  },
+  {
+    id: "cerave-locao-facial-hidratante-52ml",
+    nome: "Loção Facial Hidratante CeraVe com 3 Ceramidas Essenciais e Niacinamida 52ml",
+    categoria: "Skincare",
+    subcategoria: "Barreira Cutânea",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-820ma-mti5ca6mgg742f.webp"
+    ],
+    precoAtual: 81.99,
+    desconto: 33,
+    nota: 5.0,
+    vendas: "+2 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/BW7SjhwNF",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Bisnaga com válvula pump de 52ml desenvolvida com dermatologistas.",
+      materialLabel: "Tecnologia MVE",
+      material: "3 Ceramidas essenciais, Ácido Hialurônico e Niacinamida sem perfume.",
+      beneficio: "Liberação prolongada de hidratação por 24h restaurando a barreira protetora do rosto."
+    }
+  },
+  {
+    id: "truss-uso-obrigatorio-original-260ml",
+    nome: "Truss Uso Obrigatório Reconstrutor Capilar e Leave-in Profissional 260ml",
+    categoria: "Cabelos",
+    subcategoria: "Reconstrução Premium",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-820lc-mqz5tccusqo74e.webp"
+    ],
+    precoAtual: 45.00,
+    desconto: 65,
+    nota: 4.8,
+    vendas: "+1 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/6AnKbyxhuL",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco spray de 260ml — pode ser usado como tratamento no banho ou leave-in.",
+      materialLabel: "Ação reconstrutora",
+      material: "Aminoácidos reconstrutores e protetor térmico contra secador e chapinha.",
+      beneficio: "Recupera cabelos descoloridos ou fragilizados devolvendo força, sedosidade e brilho."
+    }
+  },
+  {
+    id: "kit-eudora-siage-shampoo-condicionador",
+    nome: "Kit Capilar Eudora Siàge Shampoo + Condicionador Tratamento de Salão",
+    categoria: "Cabelos",
+    subcategoria: "Dupla Diária",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-7qukw-lf65j4fllbzf52.webp"
+    ],
+    precoAtual: 79.90,
+    desconto: 47,
+    nota: 5.0,
+    vendas: "+7 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/2BHBqUl1ba",
+    detalhes: {
+      tamanhoLabel: "Conteúdo do kit",
+      tamanho: "1 Shampoo + 1 Condicionador da linha profissional Eudora Siàge.",
+      materialLabel: "Biotecnologia Affinité 4D",
+      material: "Detecta os danos do fio e trata até a camada mais profunda mesmo após o enxágue.",
+      beneficio: "Limpeza hidratante, fios alinhados, perfumados e com maciez imediata."
+    }
+  },
+  {
+    id: "mascara-hidratacao-morte-subita-lola-450g",
+    nome: "Máscara Super Hidratante Morte Súbita 450g — Lola Cosmetics",
+    categoria: "Cabelos",
+    subcategoria: "Hidratação Profunda",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/sg-11134201-82587-msn8e6rkwpaa47.webp"
+    ],
+    precoAtual: 39.90,
+    desconto: 47,
+    nota: 4.9,
+    vendas: "+1 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/907Vz5c95n",
+    detalhes: {
+      tamanhoLabel: "Peso líquido",
+      tamanho: "Pote grande de 450g da máscara mais famosa da Lola Cosmetics.",
+      materialLabel: "Fórmula vegana",
+      material: "Extrato de Aloe Vera, Óleo de Coco, Manteiga de Cacau e Aminoácidos.",
+      beneficio: "Salva fios sedentos e pós-coloração na primeira aplicação, desembaraçando como manteiga."
+    }
+  },
+  {
+    id: "kit-2-tonicos-capilares-alho-gota-dourada",
+    nome: "Kit 2 Tônicos Capilares para Fortalecimento Antiqueda Gota Dourada 100ml",
+    categoria: "Cabelos",
+    subcategoria: "Crescimento & Raiz",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-7r98o-mc23b0nwwvyd6f.webp"
+    ],
+    precoAtual: 25.00,
+    desconto: 28,
+    nota: 4.9,
+    vendas: "+8 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/1qeLRxxt0E",
+    detalhes: {
+      tamanhoLabel: "Conteúdo do kit",
+      tamanho: "2 frascos de 100ml com medidor graduado de aplicações na raiz.",
+      materialLabel: "Ação fortalecedora",
+      material: "Extrato de Alho desodorizado, Aloe Vera e Calêndula para o couro cabeludo.",
+      beneficio: "Fortalece a raiz, combate queda e caspa e auxilia no crescimento saudável dos fios."
+    }
+  },
+  {
+    id: "perfume-arabe-sabah-al-ward-100ml-edp",
+    nome: "Perfume Feminino Árabe Sabah Al Ward Eau de Parfum 100ml Alta Fixação",
+    categoria: "Perfumaria",
+    subcategoria: "Eau de Parfum Árabe",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-7r98o-ma5yywimmow1b5.webp"
+    ],
+    precoAtual: 149.00,
+    desconto: 38,
+    nota: 4.8,
+    vendas: "+10 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/7fc8OwmOxu",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco luxuoso de 100ml Eau de Parfum (EDP) em caixa colecionável.",
+      materialLabel: "Família olfativa",
+      material: "Oriental Floral envolvente com pimenta rosa, mandarina, flor de laranjeira, cacau e baunilha.",
+      beneficio: "Um dos perfumes árabes mais desejados do Brasil, com fixação e rastro impressionantes."
+    }
+  },
+  {
+    id: "lattafa-yara-perfume-mist-body-splash-250ml",
+    nome: "Lattafa Yara Perfume Mist Body Splash Feminino Árabe Original 250ml",
+    categoria: "Perfumaria",
+    subcategoria: "Perfumaria Árabe",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/sg-11134201-824hb-mpwodn8jefbfc0.webp"
+    ],
+    precoAtual: 119.90,
+    desconto: 28,
+    nota: 5.0,
+    vendas: "+140 vendidos",
+    linkShopee: "https://s.shopee.com.br/BW7T0SClo",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco spray grande de 250ml do fenômeno mundial Yara da Lattafa.",
+      materialLabel: "Perfil olfativo",
+      material: "Gourmand Floral cremoso com notas de orquídea, frutas tropicais, baunilha e almíscar.",
+      beneficio: "Aroma doce aveludado inconfundível perfeito para perfumar o corpo e cabelos."
+    }
+  },
+  {
+    id: "body-splash-cheiro-de-perigo-spoiler-200ml",
+    nome: "Body Splash Feminino Cheiro de Perigo Spoiler 200ml Fragrância Marcante",
+    categoria: "Perfumaria",
+    subcategoria: "Body Splash",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-820lz-mts5mch6xtz64f.webp"
+    ],
+    precoAtual: 69.89,
+    desconto: 30,
+    nota: 4.9,
+    vendas: "+8 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/9AQwBiBu0T",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco spray de 200ml versátil para dia e noite.",
+      materialLabel: "Perfil olfativo",
+      material: "Fragrância feminina sensual, moderna e elogiada por onde passa.",
+      beneficio: "Alta concentração aromática que entrega presença de perfume com leveza de splash."
+    }
+  },
+  {
+    id: "body-splash-giovanna-baby-classic-260ml",
+    nome: "Body Splash Desodorante Colônia Giovanna Baby Fragrância Clássica 260ml",
+    categoria: "Perfumaria",
+    subcategoria: "Clássico Pós-Banho",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-820m3-mu2d4iwuhkhv09.webp"
+    ],
+    precoAtual: 25.99,
+    desconto: 13,
+    nota: 4.9,
+    vendas: "+1 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/4qHx1dDDSR",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Embalagem generosa de 260ml com válvula spray.",
+      materialLabel: "Família olfativa",
+      material: "Bouquet floral lavanda delicado e confortável que nunca sai de moda.",
+      beneficio: "Cheirinho inconfundível de aconchego e banho fresco a qualquer hora do dia."
+    }
+  },
+  {
+    id: "body-splash-ciclo-forever-feminino-200ml",
+    nome: "Body Splash Feminino Ciclo Cosméticos Forever 200ml Doce Envolvente",
+    categoria: "Perfumaria",
+    subcategoria: "Body Splash",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-7qukw-lhtpb811dbp39d.webp"
+    ],
+    precoAtual: 39.90,
+    desconto: 11,
+    nota: 4.9,
+    vendas: "+1 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/1ChGwE3Ak",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco estampado de 200ml da linha best-seller Forever.",
+      materialLabel: "Notas olfativas",
+      material: "Frutado Gourmand com lichia, kiwi, chocolate branco, jasmim e musk.",
+      beneficio: "Perfuma com doçura equilibrada e excelente duração na pele."
+    }
+  },
+  {
+    id: "desodorante-creme-herbissimo-care-rosa-mosqueta",
+    nome: "Creme Desodorante Antitranspirante Herbíssimo Care Rosa Mosqueta & Niacinamida 55g",
+    categoria: "Corpo & Banho",
+    subcategoria: "Cuidado das Axilas",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820ma-mu0np745ex373e.webp"
+    ],
+    precoAtual: 11.12,
+    desconto: 20,
+    nota: 4.9,
+    vendas: "+100 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/8KrpCSd4dv",
+    detalhes: {
+      tamanhoLabel: "Peso líquido",
+      tamanho: "Bisnaga prática aplicadora de 55g sem álcool etílico.",
+      materialLabel: "Ativos uniformizadores",
+      material: "Óleo de Rosa Mosqueta + Niacinamida hidratante para a pele delicada das axilas.",
+      beneficio: "48h de proteção antitranspirante enquanto hidrata e ajuda a uniformizar o tom das axilas."
+    }
+  },
+  {
+    id: "oleo-corporal-paixao-tentadora-100ml",
+    nome: "Óleo Corporal Hidratante Desodorante Paixão Tentadora Óleo de Amêndoas 100ml",
+    categoria: "Corpo & Banho",
+    subcategoria: "Óleo Corporal",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/sg-11134201-8259z-mrzwsm7jjxmpb4.webp"
+    ],
+    precoAtual: 16.90,
+    desconto: 15,
+    nota: 4.9,
+    vendas: "+4 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/70MRbuWtR6",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco de 100ml fácil de aplicar ainda no banho ou com a pele seca.",
+      materialLabel: "Fórmula",
+      material: "Óleo de Amêndoas nutritivo de toque macio e fragrância marcante.",
+      beneficio: "Hidratação 24h deixando a pele iluminada, perfumada e super sedosa."
+    }
+  },
+  {
+    id: "sabonete-liquido-granado-glicerina-tradicional-500ml",
+    nome: "Sabonete Líquido de Glicerina Granado Suave Corpo e Rosto Pump 500ml",
+    categoria: "Corpo & Banho",
+    subcategoria: "Banho Suave",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/sg-11134201-8259m-mwlltxe0ow00f3.webp"
+    ],
+    precoAtual: 35.99,
+    nota: 4.9,
+    vendas: "+4 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/9fNCmrmPQb",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Embalagem econômica de 500ml com válvula pump.",
+      materialLabel: "Fórmula hipoalergênica",
+      material: "Glicerina vegetal pura com pH da pele — dermatologicamente testado.",
+      beneficio: "Limpeza ultradelicada para banho e lavabo que deixa a pele macia e cheirosa."
+    }
+  },
+  {
+    id: "hidratante-corporal-tododia-cereja-e-avela-400ml",
+    nome: "Creme Desodorante Nutritivo Corporal Tododia Cereja e Avelã 400ml",
+    categoria: "Corpo & Banho",
+    subcategoria: "Nutrição Prebiótica",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/597f0264bda225f089101eeb97650b89.webp"
+    ],
+    precoAtual: 44.98,
+    nota: 4.9,
+    vendas: "+4 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/8fUfavau41",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco pump de 400ml de uma das fragrâncias mais amadas do Brasil.",
+      materialLabel: "Nutrição inteligente",
+      material: "Prebiótico, Manteiga de Cacau e Óleo de Linhaça que se adaptam à sua pele.",
+      beneficio: "Pele mais firme, ultramacia e perfumada com notas adocicadas de cereja e avelã."
+    }
   }
 ];
