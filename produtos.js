@@ -1547,5 +1547,173 @@ const PRODUTOS = [
       material: "Combina brilho espelhado de óleo nutritivo com pigmento tint que tinge suavemente.",
       beneficio: "Lábios super tratados, brilhantes e com corzinha saudável mesmo após o brilho sair."
     }
+  },
+  {
+    id: "hoygi-serum-niacinamida-10-txa-3-acido-hialuronico",
+    nome: "Sérum Facial Hoygi Niacinamida 10% + TXA 3% + Ácido Hialurônico Clareador 30ml",
+    categoria: "Skincare",
+    subcategoria: "Clareador & Uniformizador",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/sg-11134201-8257v-mthtim5tf08z6b.webp"
+    ],
+    precoAtual: 25.60,
+    desconto: 77,
+    nota: 4.9,
+    vendas: "+400 vendidos",
+    linkShopee: "https://s.shopee.com.br/3VmZgKM6WH",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco conta-gotas de 30ml de rápida absorção para uso diário.",
+      materialLabel: "Tríade de ativos",
+      material: "10% Niacinamida + 3% Ácido Tranexâmico (TXA) + Ácido Hialurônico hidratante.",
+      beneficio: "Combate marcas escuras, uniformiza o tom da pele e deixa acabamento glass skin luminoso."
+    }
+  },
+  {
+    id: "oleo-vegetal-rosa-mosqueta-rubiginosa-100-puro",
+    nome: "Óleo de Rosa Mosqueta Rubiginosa 100% Puro Regenerador Corporal e Facial",
+    categoria: "Corpo & Banho",
+    subcategoria: "Óleo Regenerador",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/sg-11134201-823rq-mpbfebffcbgh76.webp"
+    ],
+    precoAtual: 11.80,
+    desconto: 76,
+    nota: 4.9,
+    vendas: "+4 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/2gDSgk8xRP",
+    detalhes: {
+      tamanhoLabel: "Uso versátil",
+      tamanho: "Frasco conta-gotas puro — pode ser usado puro na pele ou misturado ao seu hidratante.",
+      materialLabel: "100% Puro",
+      material: "Rico em ácidos graxos essenciais Ômega 3, 6 e 9 e pró-vitamina A.",
+      beneficio: "Auxilia na regeneração de estrias, cicatrizes, áreas ressecadas e manchas na pele."
+    }
+  },
+  {
+    id: "perfume-feminino-attracione-woman-alta-fixacao",
+    nome: "Perfume Feminino Attracione Woman Eau de Parfum Fragrância Envolvente",
+    categoria: "Perfumaria",
+    subcategoria: "Perfume Feminino",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-7r98o-m9g8de45a3w911.webp"
+    ],
+    precoAtual: 44.00,
+    desconto: 74,
+    nota: 4.9,
+    vendas: "+1 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/4B2GTQ5CNX",
+    detalhes: {
+      tamanhoLabel: "Apresentação",
+      tamanho: "Frasco sofisticado com válvula spray de alta dispersão.",
+      materialLabel: "Perfil olfativo",
+      material: "Floral Oriental sedutor, intenso e desenvolvido para ocasiões especiais.",
+      beneficio: "Alta fixação na pele com rastro marcante que rende elogios."
+    }
+  },
+  {
+    id: "creme-ureia-pes-rachados-maos-cotovelos-ressecados",
+    nome: "Creme Hidratante Intensivo com Ureia para Pés Rachados, Mãos e Cotovelos",
+    categoria: "Corpo & Banho",
+    subcategoria: "Hidratação Reparadora",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820l9-mt8jkxtt1lhffc.webp"
+    ],
+    precoAtual: 12.99,
+    desconto: 63,
+    nota: 4.9,
+    vendas: "+1 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/50bNT0DfXh",
+    detalhes: {
+      tamanhoLabel: "Ação intensiva",
+      tamanho: "Creme concentrado ideal para usar à noite nos calcanhares, joelhos e cotovelos.",
+      materialLabel: "Ativo principal",
+      material: "Ureia de alto poder umectante e queratolítico suave que amacia a pele espessa.",
+      beneficio: "Recupera pés ásperos e rachados devolvendo toque macio já nos primeiros dias."
+    }
+  },
+  {
+    id: "kit-2-body-splash-dolce-florata-red-200ml",
+    nome: "Kit 2 Body Splash Femininos Dolce + Florata Red 200ml Fragrâncias Marcantes",
+    categoria: "Perfumaria",
+    subcategoria: "Combo 2 Unidades",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820lg-mtdyn13q445cbb.webp"
+    ],
+    precoAtual: 44.00,
+    desconto: 56,
+    nota: 4.9,
+    vendas: "+1 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/7pvYq9zh90",
+    detalhes: {
+      tamanhoLabel: "Conteúdo do kit",
+      tamanho: "2 frascos grandes de 200ml cada (total 400ml de perfumação diária).",
+      materialLabel: "Duas opções de estilo",
+      material: "1 aroma Gourmand Adocicado (Dolce) + 1 Floral Frutado Vibrante (Red).",
+      beneficio: "Dois perfumes versáteis pelo preço de um para alternar entre dia e noite."
+    }
+  },
+  {
+    id: "protetor-termico-capilar-ultra-liso-antifrizz-120ml",
+    nome: "Spray Protetor Térmico Capilar Ultra Liso Brilho Espelhado e Antifrizz 120ml",
+    categoria: "Cabelos",
+    subcategoria: "Termoativado",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820m3-mm3g8mlgqv4034.webp"
+    ],
+    precoAtual: 26.95,
+    desconto: 55,
+    nota: 4.9,
+    vendas: "+1 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/40iqH5ONS1",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco spray de 120ml prático para borrifar nos fios úmidos antes de secar.",
+      materialLabel: "Blindagem antiumidade",
+      material: "Forma filme leve termoativado pelo calor do secador sem química agressiva.",
+      beneficio: "Acelera a escova, bloqueia o frizz da umidade e mantém os fios alinhados por mais tempo."
+    }
+  },
+  {
+    id: "espuma-cremosa-limpeza-facial-aloe-vera-dermachem-240ml",
+    nome: "Espuma Cremosa de Limpeza Facial com Escova Silicone e Aloe Vera 240ml — Dermachem",
+    categoria: "Skincare",
+    subcategoria: "Espuma de Limpeza",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820m3-moptbgink1kw45.webp"
+    ],
+    precoAtual: 17.54,
+    desconto: 51,
+    nota: 4.9,
+    vendas: "+2 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/5LEDrfbaQT",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco grande de 240ml com válvula formadora de mousse instantânea.",
+      materialLabel: "Fórmula calmante",
+      material: "Extrato de Aloe Vera (Babosa) hidratante que limpa profundamente sem agredir.",
+      beneficio: "Espuma macia que remove resíduos de poluição e maquiagem deixando sensação refrescante."
+    }
+  },
+  {
+    id: "spray-liso-cetim-salao-em-casa-termoativado-200ml",
+    nome: "Fluido Termoativado Spray Liso Cetim Salão em Casa Protetor Térmico Antifrizz 200ml",
+    categoria: "Cabelos",
+    subcategoria: "Efeito Desmaia Fios",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820l5-mtxx2cth0oaq42.webp"
+    ],
+    precoAtual: 39.90,
+    desconto: 50,
+    nota: 4.9,
+    vendas: "+2 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/2LacI1QBUT",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco spray generoso de 200ml sem enxágue.",
+      materialLabel: "Efeito memória",
+      material: "Ativado pelo calor do secador ou prancha, selando as cutículas sem pesar.",
+      beneficio: "Toque de cetim imediato, proteção térmica até 230°C e brilho espelhado de salão."
+    }
   }
 ];
