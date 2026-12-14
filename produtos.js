@@ -1715,5 +1715,112 @@ const PRODUTOS = [
       material: "Ativado pelo calor do secador ou prancha, selando as cutículas sem pesar.",
       beneficio: "Toque de cetim imediato, proteção térmica até 230°C e brilho espelhado de salão."
     }
+  },
+
+  // ==================== LOTE 5 — +5 SUPER DESCONTOS (+50% OFF) ====================
+  {
+    id: "mascara-facial-coreana-medicube-sheet-mask",
+    nome: "Máscara Facial Coreana em Folha Medicube K-Beauty Hidratação & Colágeno",
+    categoria: "Skincare",
+    subcategoria: "Sheet Mask K-Beauty",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/sg-11134207-82628-mkixh9h7b4sja3.webp"
+    ],
+    precoAtual: 23.00,
+    desconto: 77,
+    nota: 4.9,
+    vendas: "+2 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/9KkOAlDZcn",
+    detalhes: {
+      tamanhoLabel: "Tratamento intensivo",
+      tamanho: "Máscara individual embebida em essência concentrada (10 versões disponíveis).",
+      materialLabel: "Dermatologia coreana",
+      material: "Tecido hipoalergênico de alta aderência com Colágeno, PDRN, Vitamina C ou Centella.",
+      beneficio: "Efeito spa de 15 minutos que devolve viço espelhado, firmeza e frescor imediato."
+    }
+  },
+  {
+    id: "primer-facial-smooth-blur-glass-hb352-ruby-rose",
+    nome: "Primer Facial Smooth Blur Glass Disfarce Óptico de Poros HB352 — Ruby Rose",
+    categoria: "Maquiagem",
+    subcategoria: "Preparação de Pele",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-820lf-mutpnr93gq9vf8.webp"
+    ],
+    precoAtual: 9.89,
+    desconto: 68,
+    nota: 4.9,
+    vendas: "+3 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/7Aftajwe0w",
+    detalhes: {
+      tamanhoLabel: "Modelo",
+      tamanho: "Primer HB352 linha Glass Ruby Rose para aplicar na zona T antes da base.",
+      materialLabel: "Efeito Blur",
+      material: "Textura siliconada aveludada que preenche linhas finas e poros abertos.",
+      beneficio: "Deixa a pele lisinha tipo filtro e faz a maquiagem durar muito mais sem abrir."
+    }
+  },
+  {
+    id: "kit-4-body-splash-victoria-vanilla-love-spell-seduction",
+    nome: "Kit 4 Body Splash Femininos Coleção Vanilla, Love Spell, Pure Seduction e Coconut",
+    categoria: "Perfumaria",
+    subcategoria: "Kit 4 Fragrâncias",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/sg-11134201-825zn-mm0k4wk8o3k0b4.webp"
+    ],
+    precoAtual: 31.90,
+    desconto: 66,
+    nota: 4.9,
+    vendas: "+2 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/8po7ZxLviE",
+    detalhes: {
+      tamanhoLabel: "Conteúdo do kit",
+      tamanho: "4 frascos spray perfumados nas fragrâncias mais famosas e desejadas.",
+      materialLabel: "Variedade olfativa",
+      material: "Baunilha Cremosa, Frutado Floral (Love Spell & Pure Seduction) e Coco Tropical.",
+      beneficio: "Um perfume diferente para cada humor ou ocasião saindo por menos de R$ 8 cada."
+    }
+  },
+  {
+    id: "mascara-teia-hidratacao-ouro-marroquino-500g-fina-maria",
+    nome: "Máscara Capilar Efeito Teia Hidratação Ouro Marroquino Argan 500g — Fina Maria",
+    categoria: "Cabelos",
+    subcategoria: "Nutrição Marroquina",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134207-820lg-mu3hyk13qarmf7.webp"
+    ],
+    precoAtual: 38.97,
+    desconto: 51,
+    nota: 4.9,
+    vendas: "+10 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/8VBHBJ20bE",
+    detalhes: {
+      tamanhoLabel: "Peso líquido",
+      tamanho: "Pote profissional de 500g de alto rendimento.",
+      materialLabel: "Ativo nobre",
+      material: "Óleo de Argan Ouro Marroquino com tecnologia efeito teia ultradeslizante.",
+      beneficio: "Nutre profundamente fios opacos e ressecados, devolvendo balanço e brilho dourado."
+    }
+  },
+  {
+    id: "kit-presente-body-splash-hidratante-esfoliante-premium",
+    nome: "Kit Autocuidado Premium 3 Itens: Body Splash + Hidratante + Esfoliante Corporal",
+    categoria: "Corpo & Banho",
+    subcategoria: "Kit Presenteável",
+    imagens: [
+      "https://down-zl-br.img.susercontent.com/br-11134211-820lw-mvmnmlbcopoiaf.webp"
+    ],
+    precoAtual: 39.89,
+    desconto: 50,
+    nota: 4.9,
+    vendas: "+2 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/W8zefZFQN",
+    detalhes: {
+      tamanhoLabel: "Conteúdo do kit",
+      tamanho: "3 produtos combinando na mesma fragrância: Esfoliante + Hidratante + Body Splash.",
+      materialLabel: "Opções de aroma",
+      material: "Disponível em fragrâncias envolventes frutadas e florais.",
+      beneficio: "Rotina completa de banho perfumado em camadas, ótima também para presentear."
+    }
   }
 ];
