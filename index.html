@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=21">
+  <link rel="stylesheet" href="style.css?v=22">
 </head>
 <body>
 
@@ -80,6 +80,22 @@
       </div>
     </div>
   </header>
+
+  <!-- Barra oficial de transparência e segurança — Afiliada Oficial Shopee -->
+  <div class="shopee-trust-strip" role="region" aria-label="Aviso oficial de afiliado Shopee e segurança">
+    <div class="container shopee-trust-inner">
+      <span class="trust-shield-pill">
+        <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          <path d="m9 12 2 2 4-4"></path>
+        </svg>
+        <span>Afiliada Oficial Shopee</span>
+      </span>
+      <p class="trust-text">
+        <strong>100% Seguro:</strong> vitrine de afiliada verificada — ao clicar, você abre e compra direto no <strong>app ou site oficial da Shopee</strong> com Garantia Shopee.
+      </p>
+    </div>
+  </div>
 
   <main class="main-content">
     <div class="container">
@@ -173,9 +189,10 @@
     <div class="container">
       <div class="footer-brand">
         <img src="logo-ka.svg" alt="" class="footer-logo" aria-hidden="true">
-        <p><strong>KA Cosméticos</strong> — Curadoria dos melhores achadinhos de maquiagem, skincare, cabelos e perfumaria na Shopee.</p>
+        <p><strong>KA Cosméticos</strong> — Vitrine oficial de achadinhos de maquiagem, skincare, cabelos e perfumaria na Shopee.</p>
       </div>
-      <p>Preços, cupons, frete e disponibilidade podem variar — confira sempre o valor final na loja.</p>
+      <p class="footer-affiliate-notice">🛡️ <strong>Aviso de Afiliada Oficial Shopee:</strong> Este site divulga ofertas selecionadas do Programa de Afiliados Shopee Brasil. Não solicitamos dados nem realizamos cobranças aqui — todo pagamento e entrega acontecem 100% no ambiente oficial da Shopee (<code>shopee.com.br</code>).</p>
+      <p>Preços, cupons, frete e disponibilidade podem variar — confira sempre o valor final no app ou site oficial da Shopee.</p>
     </div>
   </footer>
 
@@ -267,7 +284,10 @@
             </svg>
           </a>
 
-          <p class="modal-store-note">Frete, prazo e valor final são confirmados diretamente no site da loja.</p>
+          <div class="modal-security-box">
+            <span class="modal-security-icon" aria-hidden="true">🛡️</span>
+            <span><strong>Produto de Afiliada Oficial Shopee:</strong> link 100% seguro verificado — você compra diretamente no app ou site oficial da Shopee com <strong>Garantia Shopee</strong>.</span>
+          </div>
         </div>
       </div>
     </article>
@@ -1118,24 +1138,34 @@
         const meta = document.createElement("div");
         meta.className = "card-meta";
 
+        if (melhorOferta.loja === "shopee" && ofertas.length === 1 && !melhorOferta.selo) {
+          const indicadoEl = document.createElement("span");
+          indicadoEl.className = "shopee-indicado";
+          indicadoEl.textContent = "Indicado";
+          meta.appendChild(indicadoEl);
+        }
+
         const temNota = Number(produto.nota) > 0;
         if (temNota) {
-          const starsEl = document.createElement("span");
-          starsEl.className = "rating-stars";
-          starsEl.setAttribute("aria-hidden", "true");
-          starsEl.textContent = "★★★★★";
-          meta.appendChild(starsEl);
-
           const ratingEl = document.createElement("span");
           ratingEl.className = "rating-pill";
-          ratingEl.textContent = Number(produto.nota).toFixed(1);
+          const starOne = document.createElement("span");
+          starOne.className = "rating-star-single";
+          starOne.setAttribute("aria-hidden", "true");
+          starOne.textContent = "★";
+          ratingEl.appendChild(starOne);
+          ratingEl.appendChild(document.createTextNode(Number(produto.nota).toFixed(1)));
           meta.appendChild(ratingEl);
         }
 
         if (produto.vendas) {
           const salesEl = document.createElement("span");
           salesEl.className = "card-sales";
-          salesEl.textContent = (temNota ? "• " : "") + produto.vendas;
+          const vendasCompacto = String(produto.vendas)
+            .replace(/\s*vendidos$/i, "")
+            .replace(/\s*vendas(\/m[eê]s)?$/i, "");
+          salesEl.textContent = (temNota ? "• " : "") + vendasCompacto;
+          salesEl.title = produto.vendas;
           meta.appendChild(salesEl);
         }
 
@@ -1168,7 +1198,19 @@
 
         const currentPrice = document.createElement("span");
         currentPrice.className = "price-current";
-        currentPrice.textContent = menorPreco > 0 ? formatarPreco(menorPreco) : "Ver preço na loja";
+        if (menorPreco > 0) {
+          const formatado = formatarPreco(menorPreco).replace(/^R\$\s*/, "");
+          const currSym = document.createElement("span");
+          currSym.className = "price-currency";
+          currSym.textContent = "R$";
+          const currVal = document.createElement("span");
+          currVal.className = "price-amount";
+          currVal.textContent = formatado;
+          currentPrice.appendChild(currSym);
+          currentPrice.appendChild(currVal);
+        } else {
+          currentPrice.textContent = "Ver na Shopee";
+        }
         priceMainRow.appendChild(currentPrice);
 
         if (desconto > 0) {
@@ -1208,11 +1250,6 @@
         if (melhorOferta.selo) {
           const shippingPill = criarSeloEnvio(melhorOferta.selo, "shipping-pill");
           if (shippingPill) storeRow.appendChild(shippingPill);
-        } else if (melhorOferta.loja === "shopee" && ofertas.length === 1) {
-          const indicadoEl = document.createElement("span");
-          indicadoEl.className = "shopee-indicado";
-          indicadoEl.textContent = "Indicado";
-          storeRow.appendChild(indicadoEl);
         }
 
         const buyLink = document.createElement("a");
@@ -1224,12 +1261,12 @@
 
         const buyLabelFull = document.createElement("span");
         buyLabelFull.className = "btn-label-full";
-        buyLabelFull.textContent = melhorLojaInfo.comprarCard;
+        buyLabelFull.textContent = melhorOferta.loja === "shopee" ? "Comprar na Shopee ↗" : melhorLojaInfo.comprarCard;
         buyLink.appendChild(buyLabelFull);
 
         const buyLabelShort = document.createElement("span");
         buyLabelShort.className = "btn-label-short";
-        buyLabelShort.textContent = "Ver oferta ↗";
+        buyLabelShort.textContent = melhorOferta.loja === "shopee" ? "Ir p/ Shopee ↗" : "Ver oferta ↗";
         buyLink.appendChild(buyLabelShort);
 
         buyLink.addEventListener("click", function (event) {
@@ -1270,8 +1307,96 @@
         title.addEventListener("keydown", abrirPorTeclado);
         pricing.addEventListener("click", abrirDetalhesCard);
 
+        card.addEventListener("pointerenter", function () {
+          ajustarOrigemZoomCard(card);
+        });
+
         return card;
       }
+
+      // Efeito Dock-Zoom inteligente (mouse + deslizar o dedo no mobile sem cortar nas bordas)
+      let cardTouchAtivo = null;
+      let timerLimparTouchZoom = null;
+      let touchMoveRaf = null;
+
+      function ajustarOrigemZoomCard(card) {
+        if (!card) return;
+        const rect = card.getBoundingClientRect();
+        const margem = 26;
+        if (rect.left < margem) {
+          card.style.transformOrigin = "left center";
+        } else if (window.innerWidth - rect.right < margem) {
+          card.style.transformOrigin = "right center";
+        } else {
+          card.style.transformOrigin = "center center";
+        }
+      }
+
+      function ativarTouchZoomCard(card) {
+        clearTimeout(timerLimparTouchZoom);
+        if (cardTouchAtivo === card) return;
+        if (cardTouchAtivo) {
+          cardTouchAtivo.classList.remove("is-touch-zoom");
+          const antPai = cardTouchAtivo.parentElement;
+          if (antPai) antPai.classList.remove("has-touch-zoom");
+        }
+        cardTouchAtivo = card;
+        if (card) {
+          ajustarOrigemZoomCard(card);
+          card.classList.add("is-touch-zoom");
+          if (card.parentElement) {
+            card.parentElement.classList.add("has-touch-zoom");
+          }
+        }
+      }
+
+      function agendarLimpezaTouchZoom(delayMs) {
+        clearTimeout(timerLimparTouchZoom);
+        timerLimparTouchZoom = setTimeout(function () {
+          if (cardTouchAtivo) {
+            cardTouchAtivo.classList.remove("is-touch-zoom");
+            if (cardTouchAtivo.parentElement) {
+              cardTouchAtivo.parentElement.classList.remove("has-touch-zoom");
+            }
+            cardTouchAtivo = null;
+          }
+        }, typeof delayMs === "number" ? delayMs : 280);
+      }
+
+      document.addEventListener("touchstart", function (event) {
+        if (state.produtoAberto || !event.touches || event.touches.length !== 1) return;
+        const alvoCard = event.target && event.target.closest ? event.target.closest(".product-card") : null;
+        if (alvoCard) {
+          ativarTouchZoomCard(alvoCard);
+        } else if (cardTouchAtivo) {
+          agendarLimpezaTouchZoom(0);
+        }
+      }, { passive: true });
+
+      document.addEventListener("touchmove", function (event) {
+        if (state.produtoAberto || !event.touches || event.touches.length !== 1) return;
+        if (touchMoveRaf !== null) return;
+        const x = event.touches[0].clientX;
+        const y = event.touches[0].clientY;
+        touchMoveRaf = requestAnimationFrame(function () {
+          touchMoveRaf = null;
+          const el = document.elementFromPoint(x, y);
+          const cardSobDedo = el && el.closest ? el.closest(".product-card") : null;
+          if (cardSobDedo) {
+            ativarTouchZoomCard(cardSobDedo);
+          } else if (cardTouchAtivo) {
+            agendarLimpezaTouchZoom(120);
+          }
+        });
+      }, { passive: true });
+
+      document.addEventListener("touchend", function () {
+        if (cardTouchAtivo) agendarLimpezaTouchZoom(260);
+      }, { passive: true });
+
+      document.addEventListener("touchcancel", function () {
+        if (cardTouchAtivo) agendarLimpezaTouchZoom(0);
+      }, { passive: true });
 
       function iniciarLoopCarrosseis() {
         if (carouselRows.length === 0) return;
