@@ -1822,5 +1822,1057 @@ const PRODUTOS = [
       material: "Disponível em fragrâncias envolventes frutadas e florais.",
       beneficio: "Rotina completa de banho perfumado em camadas, ótima também para presentear."
     }
+  },
+
+  // ==================== LOTE 6 — +50 OFERTAS ACIMA DE 30% OFF ====================
+  {
+    id: "caneta-sobrancelha-fio-a-fio-4-pontas-prova-dagua",
+    nome: "Caneta de Sobrancelha Fio a Fio 4 Pontas à Prova d'Água Efeito Microblading Natural",
+    categoria: "Maquiagem",
+    subcategoria: "Sobrancelhas",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134211-820l8-ms8njpxdznrb76.webp"
+    ],
+    precoAtual: 17.98,
+    desconto: 80,
+    nota: 4.9,
+    vendas: "+10 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/4B2JoJfpT4",
+    detalhes: {
+      tamanhoLabel: "Ponta garfo 4D",
+      tamanho: "Ponta quádrupla ultrafina que desenha fios realistas imitando pelos naturais.",
+      materialLabel: "Fixação 24h",
+      material: "Resistente à água e ao suor sem escorrer nem esverdear ao longo do dia.",
+      beneficio: "Preenche falhas da sobrancelha em segundos com acabamento super natural."
+    }
+  },
+  {
+    id: "batom-matte-veludo-24h-prova-dagua-antiaderente",
+    nome: "Batom Matte Aveludado 24 Horas Longa Duração à Prova d'Água Antiaderente",
+    categoria: "Maquiagem",
+    subcategoria: "Lábios Matte",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/sg-11134201-7rcf1-ltbu078h59krc3.webp"
+    ],
+    precoAtual: 8.75,
+    desconto: 76,
+    nota: 4.9,
+    vendas: "+1 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/9pggYtcDQv",
+    detalhes: {
+      tamanhoLabel: "Acabamento",
+      tamanho: "Textura mousse veludo leve que desliza fácil e seca sem repuxar.",
+      materialLabel: "Não transfere",
+      material: "Fórmula à prova de copos e beijos com alta pigmentação desde a primeira passada.",
+      beneficio: "Lábios coloridos e impecáveis do trabalho à festa sem precisar retocar."
+    }
+  },
+  {
+    id: "kiko-milano-lip-gloss-brilho-espelhado",
+    nome: "Gloss Labial KIKO Milano 3D Hydra Brilho Intenso Efeito Espelhado Confortável",
+    categoria: "Maquiagem",
+    subcategoria: "Lábios Importados",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820lz-mrvsdy9mcp3bc0.webp"
+    ],
+    precoAtual: 23.88,
+    desconto: 73,
+    nota: 4.9,
+    vendas: "+3 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/9AQzlfN9gV",
+    detalhes: {
+      tamanhoLabel: "Aplicador macio",
+      tamanho: "Ponteira aveludada de precisão que deposita a medida exata de brilho.",
+      materialLabel: "Textura 3D",
+      material: "Fórmula emoliente suave que não escorre pelas linhas e não deixa os lábios grudentos.",
+      beneficio: "Efeito vidro sofisticado com reflexos luminosos que valorizam qualquer tom de pele."
+    }
+  },
+  {
+    id: "batom-magico-colorido-hidratante-bella-femme",
+    nome: "Batom Mágico Hidratante Muda de Cor conforme pH Labial 24h — Bella Femme",
+    categoria: "Maquiagem",
+    subcategoria: "Lip Tint & Hidratação",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134201-820lc-mqyqbxq5pts51f.webp"
+    ],
+    precoAtual: 5.98,
+    desconto: 70,
+    nota: 4.9,
+    vendas: "+3 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/4B2JoTozMw",
+    detalhes: {
+      tamanhoLabel: "Tecnologia pH",
+      tamanho: "Bala compacta clássica que reage ao pH da pele criando um tom rosado único.",
+      materialLabel: "Fixação tint",
+      material: "Pigmento de longa fixação com ação emoliente que hidrata os lábios.",
+      beneficio: "Corzinha natural de saúde que dura o dia inteiro gastando menos de R$ 6."
+    }
+  },
+  {
+    id: "paleta-facial-3-em-1-iluminador-blush-contorno-glow",
+    nome: "Paleta Facial Compacta 3 em 1: Iluminador, Blush e Contorno Glow Alta Pigmentação",
+    categoria: "Maquiagem",
+    subcategoria: "Pele Iluminada",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820me-mrtw0emb1kau94.webp"
+    ],
+    precoAtual: 21.99,
+    desconto: 68,
+    nota: 4.9,
+    vendas: "+100 vendidos",
+    linkShopee: "https://s.shopee.com.br/7AfvNwniUl",
+    detalhes: {
+      tamanhoLabel: "Trio essencial",
+      tamanho: "Estojo compacto com os 3 passos de acabamento da pele no mesmo lugar.",
+      materialLabel: "Textura fina",
+      material: "Pó acetinado fácil de construir camadas sem marcar poros.",
+      beneficio: "Economiza espaço na nécessaire entregando contorno, corado e glow radiante."
+    }
+  },
+  {
+    id: "lapis-sobrancelha-liquido-definicao-natural-prova-dagua",
+    nome: "Delineador Líquido de Sobrancelhas Definição Natural Longa Duração à Prova d'Água",
+    categoria: "Maquiagem",
+    subcategoria: "Design de Sobrancelhas",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/sg-11134201-82620-mkjr5fqpg26e40.webp"
+    ],
+    precoAtual: 11.99,
+    desconto: 63,
+    nota: 4.9,
+    vendas: "+10 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/3B9mcSAuWp",
+    detalhes: {
+      tamanhoLabel: "Traço preciso",
+      tamanho: "Aplicador anatômico fácil de controlar para desenhar do início à cauda.",
+      materialLabel: "Secagem rápida",
+      material: "Fórmula resistente à umidade e oleosidade da pele.",
+      beneficio: "Sobrancelhas alinhadas e definidas o dia todo sem borrar."
+    }
+  },
+  {
+    id: "paleta-iluminadores-famoty-champagne-4-cores",
+    nome: "Paleta de Iluminadores Faciais Famoty Champagne Glow 4 Cores Cintilantes",
+    categoria: "Maquiagem",
+    subcategoria: "Iluminador",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/sg-11134201-7rfhl-m3xavu6c1e8bf6.webp"
+    ],
+    precoAtual: 23.90,
+    desconto: 46,
+    nota: 4.9,
+    vendas: "+1 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/6VQEah47ld",
+    detalhes: {
+      tamanhoLabel: "4 tons luminosos",
+      tamanho: "Quarteto versátil com tons champagne, perolado, rosé e dourado quente.",
+      materialLabel: "Brilho espelhado",
+      material: "Textura amanteigada sem partículas grossas de glitter — serve também como sombra.",
+      beneficio: "Realça têmporas, ponta do nariz e canto interno dos olhos com glow sofisticado."
+    }
+  },
+  {
+    id: "bb-cream-cushion-base-corretivo-esponja-cogumelo",
+    nome: "BB Cream Cushion Base e Corretivo Hidratante com Aplicador Esponja Cogumelo",
+    categoria: "Maquiagem",
+    subcategoria: "Base Cushion",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/sg-11134201-822yk-mo94qpmn0j5y3a.webp"
+    ],
+    precoAtual: 31.99,
+    desconto: 36,
+    nota: 4.9,
+    vendas: "+8 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/115I2V0L8P",
+    detalhes: {
+      tamanhoLabel: "Kit completo",
+      tamanho: "Pote Cushion almofadado + Esponja Cogumelo 360° macia com cabo.",
+      materialLabel: "Cobertura inteligente",
+      material: "Fórmula hidratante respirável que uniformiza vermelhidão, manchas e poros.",
+      beneficio: "Pele pronta em 30 segundos com acabamento viçoso natural sem pesar."
+    }
+  },
+  {
+    id: "henna-pronta-design-sobrancelhas-15g",
+    nome: "Henna em Gel Pronta para Uso Design de Sobrancelhas Fácil Aplicação 15g",
+    categoria: "Maquiagem",
+    subcategoria: "Henna Sobrancelhas",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820ls-msa9tarhtpmvac.webp"
+    ],
+    precoAtual: 22.95,
+    desconto: 34,
+    nota: 4.9,
+    vendas: "+3 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/9KkPxp8DHz",
+    detalhes: {
+      tamanhoLabel: "Peso líquido",
+      tamanho: "Bisnaga de 15g pronta para aplicar — dispensa misturar fixador ou água oxigenada.",
+      materialLabel: "Rendimento",
+      material: "Rende dezenas de aplicações com pigmentação uniforme na pele e nos fios.",
+      beneficio: "Design de sobrancelhas profissional em casa em poucos minutos."
+    }
+  },
+  {
+    id: "celimax-creme-iluminador-poros-manchas-escuras-35ml",
+    nome: "Creme Facial Coreano Celimax Pore + Dark Spot Brightening Clareador de Manchas 35ml",
+    categoria: "Skincare",
+    subcategoria: "Clareador K-Beauty",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/sg-11134201-8258j-mun7ke2dhu6edd.webp"
+    ],
+    precoAtual: 26.19,
+    desconto: 80,
+    nota: 4.9,
+    vendas: "+600 vendidos",
+    linkShopee: "https://s.shopee.com.br/5VXhOt2rRB",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Bisnaga de 35ml da marca dermatológica coreana Celimax.",
+      materialLabel: "Ativos K-Beauty",
+      material: "Ácido Tranexâmico + Niacinamida + Melazero de textura leve sem perfume.",
+      beneficio: "Atua diretamente em manchas escuras, melasma leve e aparência de poros dilatados."
+    }
+  },
+  {
+    id: "serum-mix-01-antioleosidade-poros-manchas",
+    nome: "Sérum Facial Mix-01 Antioleosidade Redutor de Poros e Clareador de Marcas 30ml",
+    categoria: "Skincare",
+    subcategoria: "Pele Oleosa & Acneica",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820m1-mq2ga1jkrocgae.webp"
+    ],
+    precoAtual: 34.88,
+    desconto: 78,
+    nota: 4.9,
+    vendas: "+5 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/1Li8RNEbfh",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco conta-gotas de 30ml para rotina noturna e diurna.",
+      materialLabel: "Multiativo",
+      material: "Combinação sinérgica de Niacinamida, Ácido Glicólico, Ácido Tranexâmico e Salicílico.",
+      beneficio: "Controla a oleosidade excessiva, afina a textura da pele e clareia marcas de espinhas."
+    }
+  },
+  {
+    id: "numbuzin-no9-nad-bio-lifting-essence-kbeauty",
+    nome: "Essência Facial Coreana Numbuzin No.9 NAD+ Bio Lifting-sil Firmeza & Peptídeos",
+    categoria: "Skincare",
+    subcategoria: "Anti-Idade K-Beauty",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/sg-11134207-8259c-mwatfyn54lqca3.webp"
+    ],
+    precoAtual: 92.05,
+    desconto: 72,
+    nota: 4.9,
+    vendas: "+2 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/5Aur0Q99lP",
+    detalhes: {
+      tamanhoLabel: "Apresentação",
+      tamanho: "Frasco pump K-Beauty Numbuzin Nº 9 — sucesso absoluto de firmeza facial.",
+      materialLabel: "50 Peptídeos + NAD+",
+      material: "Bio-lifting com NAD+ antioxidante e complexo concentrado de 50 peptídeos.",
+      beneficio: "Melhora a elasticidade, preenche linhas de expressão e devolve contorno firme ao rosto."
+    }
+  },
+  {
+    id: "hidrabene-serum-ghk-cu-peptideo-cobre-firmeza",
+    nome: "Sérum Facial Hidrabene GHK-Cu Peptídeo de Cobre Firmeza e Densidade da Pele",
+    categoria: "Skincare",
+    subcategoria: "Peptídeos Pró-Colágeno",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820lb-mul5tmdl5eyob2.webp"
+    ],
+    precoAtual: 79.90,
+    desconto: 67,
+    nota: 4.9,
+    vendas: "+2 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/9KkPy4xh6D",
+    detalhes: {
+      tamanhoLabel: "Alta concentração",
+      tamanho: "Frasco conta-gotas com coloração azul natural própria do Peptídeo de Cobre puro.",
+      materialLabel: "700 Nano Peptídeos",
+      material: "GHK-Cu + nanopeptídeos regeneradores dermatologicamente testados.",
+      beneficio: "Estimula colágeno, repara a pele sensibilizada e reduz rugas finas com toque sedoso."
+    }
+  },
+  {
+    id: "protetor-solar-anasol-clareador-fps90-oil-free-60g",
+    nome: "Protetor Solar Facial Anasol Clareador FPS 90 Antimanchas Toque Seco Oil-Free 60g",
+    categoria: "Skincare",
+    subcategoria: "Proteção Extrema FPS 90",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820lz-mt6s5eywqn7p9b.webp"
+    ],
+    precoAtual: 49.90,
+    desconto: 57,
+    nota: 4.9,
+    vendas: "+3 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/AAJWxYDnxa",
+    detalhes: {
+      tamanhoLabel: "Peso líquido",
+      tamanho: "Bisnaga de 60g (20% mais produto que os protetores faciais comuns de 50g).",
+      materialLabel: "FPS 90 + Niacinamida",
+      material: "Dupla proteção UVA/UVB altíssima com Niacinamida clareadora e Aloe Vera.",
+      beneficio: "Indispensável para quem trata melasma ou manchas e precisa de bloqueio solar máximo."
+    }
+  },
+  {
+    id: "protetor-solar-facial-com-cor-fps50-toque-seco-sunless",
+    nome: "Protetor Solar Facial com Cor Efeito Base Natural Toque Seco FPS 50 — Sunless",
+    categoria: "Skincare",
+    subcategoria: "Protetor com Cor",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820le-mw1ld5yb82yo65.webp"
+    ],
+    precoAtual: 35.98,
+    desconto: 40,
+    nota: 4.9,
+    vendas: "+1 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/7KzLaLT3kx",
+    detalhes: {
+      tamanhoLabel: "Praticidade 2 em 1",
+      tamanho: "Substitui a base no dia a dia protegendo contra sol e luz azul de telas.",
+      materialLabel: "Toque aveludado",
+      material: "Fórmula oil-free resistente à água que controla o brilho sem craquelar.",
+      beneficio: "Uniformiza imperfeições na hora enquanto previne o fotoenvelhecimento."
+    }
+  },
+  {
+    id: "celimax-vita-a-retinal-shot-tightening-booster-15ml",
+    nome: "Booster Coreano Celimax The Vita-A Retinal Shot Poros & Linhas Finas 15ml",
+    categoria: "Skincare",
+    subcategoria: "Retinal Coreano",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/sg-11134207-825ai-mr9pynhmd43k22.webp"
+    ],
+    precoAtual: 136.50,
+    desconto: 38,
+    nota: 4.9,
+    vendas: "+10 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/115I2lBTY6",
+    detalhes: {
+      tamanhoLabel: "Tratamento noturno",
+      tamanho: "Bisnaga concentrada de 15ml — viral global de renovação celular K-Beauty.",
+      materialLabel: "Retinal Lipossomal + Matrixyl",
+      material: "0,1% de Retinal puro (mais rápido que o retinol tradicional) + 3% Matrixyl.",
+      beneficio: "Refina poros abertos, alisa textura irregular e firma linhas de expressão."
+    }
+  },
+  {
+    id: "kit-principia-2-protetores-solares-ps01-ps05",
+    nome: "Kit Duplo Protetor Solar Facial Principia: PS-01 Fluido FPS 60 + PS-05 FPS 70",
+    categoria: "Skincare",
+    subcategoria: "Combo Proteção Solar",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820la-mmt07g0rint06e.webp"
+    ],
+    precoAtual: 75.59,
+    desconto: 30,
+    nota: 4.9,
+    vendas: "+4 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/1qeP2EsOiv",
+    detalhes: {
+      tamanhoLabel: "Conteúdo do kit",
+      tamanho: "2 protetores faciais Principia completos (PS-01 FPS 60 + PS-05 FPS 70).",
+      materialLabel: "Toque seco fluido",
+      material: "Com Niacinamida, sem fragrância, não arde os olhos e não deixa rastro branco.",
+      beneficio: "Estoque de proteção solar dermatológica para meses com desconto no combo."
+    }
+  },
+  {
+    id: "kit-principia-antiacne-essencial-4-produtos",
+    nome: "Kit Completo Antiacne Principia 4 Passos: Gel Limpeza + Hidratante + Mix-01 + Protetor FPS 60",
+    categoria: "Skincare",
+    subcategoria: "Rotina Antiacne 4x",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820lp-mmsy97ne6q6c38.webp"
+    ],
+    precoAtual: 179.18,
+    desconto: 30,
+    nota: 4.9,
+    vendas: "+2 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/70MVBjhWnI",
+    detalhes: {
+      tamanhoLabel: "Rotina completa",
+      tamanho: "4 produtos full-size: Gel GL-01 + Gel Hidratante GH-01 + Sérum Mix-01 + Protetor PS-01.",
+      materialLabel: "Protocolo dermatológico",
+      material: "Ácido Salicílico, Niacinamida, Ácido Glicólico, Hialurônico e FPS 60 toque seco.",
+      beneficio: "Todos os passos de manhã e noite reunidos para controlar acne, cravos e oleosidade."
+    }
+  },
+  {
+    id: "kit-wella-invigo-nutri-enrich-profissional-litro",
+    nome: "Kit Salão Wella Professionals Invigo Nutri-Enrich Shampoo + Condicionador + Válvulas",
+    categoria: "Cabelos",
+    subcategoria: "Salão Profissional",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/sg-11134201-7rdx0-m15pe0s36kro6c.webp"
+    ],
+    precoAtual: 329.00,
+    desconto: 63,
+    nota: 4.9,
+    vendas: "+7 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/5LEHCmGB6f",
+    detalhes: {
+      tamanhoLabel: "Tamanho profissional",
+      tamanho: "Kit Wella Invigo Nutri-Enrich completo acompanhado das válvulas pump dosadoras.",
+      materialLabel: "Goji Berry + Vitamina E",
+      material: "Complexo Nutri-Enrich com Ácido Oleico, Pantenol e Goji Berry.",
+      beneficio: "Nutrição imediata de alto padrão que transforma cabelos secos em fios de seda."
+    }
+  },
+  {
+    id: "oleo-capilar-superpoderoso-forever-liss-7ml",
+    nome: "Óleo Capilar Reparador Superpoderoso Ai Que Hidratada! Brilho & Pontas — Forever Liss",
+    categoria: "Cabelos",
+    subcategoria: "Dose Reparadora",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134201-820la-mqyb1k15t4at2b.webp"
+    ],
+    precoAtual: 9.90,
+    desconto: 60,
+    nota: 4.9,
+    vendas: "+2 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/8AYSa2zRel",
+    detalhes: {
+      tamanhoLabel: "Tamanho bolsa",
+      tamanho: "Frasco compacto de 7ml perfeito para levar na bolsa ou potencializar máscaras.",
+      materialLabel: "Zero frizz",
+      material: "Blend concentrado de silicones nobres e óleos nutritivos leves.",
+      beneficio: "Alinha fios arrepiados na hora e perfuma o cabelo por menos de R$ 10."
+    }
+  },
+  {
+    id: "kit-capilar-mix-silicone-soul-3-itens-turbo",
+    nome: "Kit Capilar Mix de Silicone Soul 3 Itens: Shampoo Turbo + Condicionador + Máscara",
+    categoria: "Cabelos",
+    subcategoria: "Kit Brilho Espelhado",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820m1-mr91da96uccn1a.webp"
+    ],
+    precoAtual: 28.54,
+    desconto: 52,
+    nota: 4.9,
+    vendas: "+3 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/4fyaPYN7Io",
+    detalhes: {
+      tamanhoLabel: "Conteúdo do kit",
+      tamanho: "Trio completo de lavagem e tratamento: Shampoo + Condicionador + Máscara.",
+      materialLabel: "Selagem de cutículas",
+      material: "Mix de silicones protetores que formam película luminosa antiumidade.",
+      beneficio: "Cabelo soltinho, desembaraçado e muito brilhante gastando menos de R$ 30 no trio."
+    }
+  },
+  {
+    id: "mini-mascaras-tratamento-capilar-40g-forever-liss",
+    nome: "Sachê Mini Máscara de Tratamento Capilar Concentrada 40g — Forever Liss",
+    categoria: "Cabelos",
+    subcategoria: "Dose de Tratamento",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/sg-11134201-7qvex-lf15as3a3kr0db.webp"
+    ],
+    precoAtual: 9.90,
+    desconto: 50,
+    nota: 4.9,
+    vendas: "+2 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/7AfvOClW1x",
+    detalhes: {
+      tamanhoLabel: "Peso líquido",
+      tamanho: "Embalagem de 40g (rende de 2 a 4 aplicações conforme o comprimento dos fios).",
+      materialLabel: "Linhas campeãs",
+      material: "Fórmulas profissionais Forever Liss ótimas para testar ou levar em viagens.",
+      beneficio: "Hidratação potente de salão com preço acessível de achadinho."
+    }
+  },
+  {
+    id: "bastao-cera-modeladora-cabelo-baby-hair-kit-pentes",
+    nome: "Bastão de Cera Capilar Modeladora Hair Wax Stick 75g Antifrizz + Kit 3 Pentes",
+    categoria: "Cabelos",
+    subcategoria: "Penteados & Sleek Hair",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820lu-mpottqtld535ba.webp"
+    ],
+    precoAtual: 24.04,
+    desconto: 39,
+    nota: 4.9,
+    vendas: "+7 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/A006lMG52m",
+    detalhes: {
+      tamanhoLabel: "Kit penteado limpo",
+      tamanho: "1 Bastão de Cera 75g + 3 Pentes de precisão para dividir, polir e estilizar baby hair.",
+      materialLabel: "Sem efeito duro",
+      material: "Cera nutritiva flexível que alinha fios novos sem deixar resíduos brancos de gel.",
+      beneficio: "O segredo do coque e rabo de cavalo alinhado impecável estilo clean girl."
+    }
+  },
+  {
+    id: "btx-capilar-volume-zero-forever-liss-250g",
+    nome: "Máscara Alinhadora Btx Capilar Volume Zero Sem Formol Antifrizz 250g — Forever Liss",
+    categoria: "Cabelos",
+    subcategoria: "Alinhamento Térmico",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-7r98o-m5ec1rkusnlxe2.webp"
+    ],
+    precoAtual: 52.90,
+    desconto: 34,
+    nota: 4.9,
+    vendas: "+2 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/907ZZZiw7u",
+    detalhes: {
+      tamanhoLabel: "Peso líquido",
+      tamanho: "Pote de 250g livre de formol e sem cheiro forte.",
+      materialLabel: "Óleo de Argan, Coco e Karité",
+      material: "Rico em ácidos orgânicos e manteigas nutritivas que selam a fibra capilar.",
+      beneficio: "Reduz o volume excessivo, disciplina o frizz e devolve maciez profunda."
+    }
+  },
+  {
+    id: "spray-bye-bye-volume-no-frizz-forever-liss-200ml",
+    nome: "Spray Fluido Termoativado Bye Bye Volume e No Frizz Liso Mágico 200ml — Forever Liss",
+    categoria: "Cabelos",
+    subcategoria: "Finalizador Antifrizz",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-7r98o-m4ubus6gp3n6fa.webp"
+    ],
+    precoAtual: 45.90,
+    desconto: 34,
+    nota: 4.9,
+    vendas: "+1 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/7VIlmot2ya",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Spray de 200ml livre de química — quanto mais usa, mais alinhado o fio fica.",
+      materialLabel: "Óleo de Dendê e Pistache",
+      material: "Nutrição leve com proteção térmica contra secador e chapinha.",
+      beneficio: "Bloqueia a umidade por dias e facilita a escova pela metade do tempo."
+    }
+  },
+  {
+    id: "mascara-sos-reconstrucao-antiquebra-forever-liss-250g",
+    nome: "Máscara Capilar SOS Reconstrução Antiemborrachamento Pós-Química 250g — Forever Liss",
+    categoria: "Cabelos",
+    subcategoria: "UTI Capilar",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/sg-11134201-8258p-mqxfypkggxz6ac.webp"
+    ],
+    precoAtual: 34.90,
+    desconto: 34,
+    nota: 4.9,
+    vendas: "+1 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/1BOiFBUUe1",
+    detalhes: {
+      tamanhoLabel: "Ação em 5 minutos",
+      tamanho: "Pote de 250g desenvolvido para socorrer cabelos elásticos e fragilizados.",
+      materialLabel: "Colágeno + Queratina + Óleo de Moringa",
+      material: "Reposição imediata de proteínas e aminoácidos estruturais do fio.",
+      beneficio: "Cessa a quebra e o efeito chiclete após luzes, progressiva ou tintura."
+    }
+  },
+  {
+    id: "kit-5-produtos-sos-cachos-salon-line-completo",
+    nome: "Kit Completo 5 Produtos SOS Cachos: Shampoo + Condicionador + Máscara + Ativador + Creme",
+    categoria: "Cabelos",
+    subcategoria: "Cachos Definidos",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-81ztc-mjzueege6fwgeb.webp"
+    ],
+    precoAtual: 77.60,
+    desconto: 30,
+    nota: 4.9,
+    vendas: "+1 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/6q34zXNbA9",
+    detalhes: {
+      tamanhoLabel: "Linha completa 5x",
+      tamanho: "5 produtos coordenados para lavar, hidratar, desembaraçar e definir cachos.",
+      materialLabel: "Fórmula suave hipoalergênica",
+      material: "Hidratação delicada que define ondas, cachos e crespos sem pesar.",
+      beneficio: "Cachos macios, cheirosos, sem nós e com definição duradoura."
+    }
+  },
+  {
+    id: "kit-5-body-splash-arabes-spray-60ml-colecao",
+    nome: "Kit 5 Perfumes Body Splash Fragrâncias Árabes Famosas Spray 60ml Alta Fixação",
+    categoria: "Perfumaria",
+    subcategoria: "Coleção 5 Árabes",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820lo-mto8p1jbhptsec.webp"
+    ],
+    precoAtual: 34.89,
+    desconto: 70,
+    nota: 4.9,
+    vendas: "+1 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/4VfADMpilZ",
+    detalhes: {
+      tamanhoLabel: "5 frascos no kit",
+      tamanho: "5 sprays portáteis de 60ml cada (300ml no total) inspirados na alta perfumaria árabe.",
+      materialLabel: "Notas amadeiradas e especiadas",
+      material: "Fragrâncias intensas, modernas e ideais também para presentear.",
+      beneficio: "Cinco opções de perfumes marcantes saindo por menos de R$ 7 cada unidade."
+    }
+  },
+  {
+    id: "perfumes-arabes-importados-bolso-15ml-nagoia",
+    nome: "Perfume de Bolso Inspirações Árabes e Importadas Alta Fixação 15ml — Nagoia",
+    categoria: "Perfumaria",
+    subcategoria: "Perfume de Bolsa",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820m0-mvp5y2mm3fnmc2.webp"
+    ],
+    precoAtual: 16.99,
+    desconto: 62,
+    nota: 4.9,
+    vendas: "+1 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/50bQoI115o",
+    detalhes: {
+      tamanhoLabel: "Tamanho portátil",
+      tamanho: "Frasco spray de vidro 15ml que cabe até na menor bolsa de festa.",
+      materialLabel: "Essência concentrada",
+      material: "Inspirado nos perfumes árabes e importados mais vendidos do momento.",
+      beneficio: "Perfeito para testar novas fragrâncias ou reaplicar fora de casa."
+    }
+  },
+  {
+    id: "perfume-contratipo-importados-alta-fixacao-30ml",
+    nome: "Perfume Eau de Parfum Inspirado em Importados Clássicos Alta Fixação 30ml",
+    categoria: "Perfumaria",
+    subcategoria: "Inspiração Importados",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-7r98o-mddb35uq4rnl31.webp"
+    ],
+    precoAtual: 29.40,
+    desconto: 51,
+    nota: 4.9,
+    vendas: "+2 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/8AYSa8o5LW",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco spray de 30ml com excelente rendimento diário.",
+      materialLabel: "Concentração EDP",
+      material: "Diversas opções femininas e masculinas consagradas com ótima projeção.",
+      beneficio: "Cheiro de perfume importado famoso por uma fração do valor."
+    }
+  },
+  {
+    id: "kit-4-body-splash-arabe-soul-200ml-feminino",
+    nome: "Kit 4 Body Splash Femininos Perfumaria Árabe Soul 200ml Desodorante Colônia",
+    categoria: "Perfumaria",
+    subcategoria: "Combo 4x 200ml",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820m4-moimwija68064c.webp"
+    ],
+    precoAtual: 49.90,
+    desconto: 49,
+    nota: 4.9,
+    vendas: "+3 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/2BHFR4pnuc",
+    detalhes: {
+      tamanhoLabel: "Conteúdo gigante",
+      tamanho: "4 frascos grandes de 200ml cada (800ml totais de body splash árabe).",
+      materialLabel: "Perfumaria oriental",
+      material: "Notas florais, frutadas, âmbar e baunilha de longa duração na pele.",
+      beneficio: "Quatro fragrâncias luxuosas saindo a R$ 12,47 cada frasco de 200ml."
+    }
+  },
+  {
+    id: "perfume-arabe-intense-men-edp-100ml",
+    nome: "Perfume Árabe Intense Eau de Parfum 100ml Fragrância Marcante sofisticada",
+    categoria: "Perfumaria",
+    subcategoria: "Eau de Parfum 100ml",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-81ztc-mj5z1khce5mu54.webp"
+    ],
+    precoAtual: 26.89,
+    desconto: 46,
+    nota: 4.9,
+    vendas: "+1 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/9AQzlwgLGi",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco imponente de 100ml em apresentação presenteável.",
+      materialLabel: "Notas envolventes",
+      material: "Acordes aromáticos especiados com fundo ambarado elegante.",
+      beneficio: "Ótima opção de presente sofisticado com fixação surpreendente."
+    }
+  },
+  {
+    id: "kit-2-perfumes-luxo-presente-casal-elegante",
+    nome: "Kit 2 Perfumes Luxo Ele & Ela Fragrâncias Clássicas Presente Casal Elegante",
+    categoria: "Perfumaria",
+    subcategoria: "Kit Presente Duplo",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820me-mqwbvnl6c2ys1d.webp"
+    ],
+    precoAtual: 32.90,
+    desconto: 45,
+    nota: 4.9,
+    vendas: "+1 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/1Ckr8EQn3",
+    detalhes: {
+      tamanhoLabel: "Conteúdo do kit",
+      tamanho: "2 perfumes completos (1 feminino floral doce elegante + 1 masculino amadeirado).",
+      materialLabel: "Apresentação luxo",
+      material: "Frascos em vidro lapidado inspirados em grandes clássicos da perfumaria.",
+      beneficio: "Dois perfumes elegantes em um único pedido com excelente custo-benefício."
+    }
+  },
+  {
+    id: "miniatura-brand-collection-original-25ml-colecionavel",
+    nome: "Perfume Miniatura Brand Collection Original 25ml Frasco Colecionável Eau de Parfum",
+    categoria: "Perfumaria",
+    subcategoria: "Miniatura de Luxo",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820lu-msvpdmxtz4sne3.webp"
+    ],
+    precoAtual: 38.90,
+    desconto: 45,
+    nota: 4.9,
+    vendas: "+1 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/3B9mcxSm4h",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Miniatura de luxo de 25ml com design encantador para penteadeira ou bolsa.",
+      materialLabel: "Brand Collection Original",
+      material: "Alta concentração de essência fiel às fragrâncias internacionais mais amadas.",
+      beneficio: "Decora a bancada e entrega perfumação intensa durante horas."
+    }
+  },
+  {
+    id: "kit-4-body-splash-arabe-luxury-attaff-rose-rouge",
+    nome: "Kit 4 Body Splash Árabe Luxury Collection: Rose, Royal Blanc, Allibah e Rouge",
+    categoria: "Perfumaria",
+    subcategoria: "Coleção Luxury 4x",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820lm-mlnjovwekr2dd2.webp"
+    ],
+    precoAtual: 59.99,
+    desconto: 38,
+    nota: 4.9,
+    vendas: "+3 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/70MVBxbOJt",
+    detalhes: {
+      tamanhoLabel: "4 fragrâncias premium",
+      tamanho: "Quarteto completo inspirado nos ícones Royal Blanc, Sabah, Yara Rose e Rouge.",
+      materialLabel: "Alta perfumação",
+      material: "Névoa perfumada envolvente para usar após o banho ou em camadas com hidratante.",
+      beneficio: "Coleção árabe completa para variar todos os dias da semana."
+    }
+  },
+  {
+    id: "creme-corporal-termoativo-estrias-celulite-popozuda-200g",
+    nome: "Creme Corporal Termoativo Firmador Anticelulite e Estrias Popozuda 200g",
+    categoria: "Corpo & Banho",
+    subcategoria: "Massagem & Firmeza",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820l7-mu2f856jdx4y80.webp"
+    ],
+    precoAtual: 69.90,
+    desconto: 56,
+    nota: 4.9,
+    vendas: "+6 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/7fcBzOhDJc",
+    detalhes: {
+      tamanhoLabel: "Peso líquido",
+      tamanho: "Pote de 200g de alto rendimento para massagem modeladora localizada.",
+      materialLabel: "Ação termoativa",
+      material: "Ativa a microcirculação local com aquecimento estimulante e ativos firmadores.",
+      beneficio: "Melhora a textura casca de laranja, firma a pele e potencializa seus cuidados corporais."
+    }
+  },
+  {
+    id: "esfoliante-corpo-rosto-labotrat-dia-a-dia-300g",
+    nome: "Esfoliante Corporal e Facial Labotrat Dia a Dia Frutas Perfumadas 300g",
+    categoria: "Corpo & Banho",
+    subcategoria: "Esfoliação Labotrat",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/sg-11134201-7rdyo-m0dlsnnjp4jy8b.webp"
+    ],
+    precoAtual: 29.90,
+    desconto: 50,
+    nota: 4.9,
+    vendas: "+400 vendidos",
+    linkShopee: "https://s.shopee.com.br/W91S5cSg8",
+    detalhes: {
+      tamanhoLabel: "Peso líquido",
+      tamanho: "Pote de 300g do esfoliante queridinho das redes sociais (diversos aromas).",
+      materialLabel: "Esfoliação nutritiva",
+      material: "Base cremosa que renova sem ressecar e perfuma o banheiro inteiro.",
+      beneficio: "Deixa a pele com toque de pêssego, luminosa e pronta para absorver o hidratante."
+    }
+  },
+  {
+    id: "kit-3-unidades-nivea-oleo-banho-hidratante-600ml",
+    nome: "Combo Econômico 3 Unidades NIVEA Sabonete Líquido Óleo de Banho (3x 200ml)",
+    categoria: "Corpo & Banho",
+    subcategoria: "Combo 3 Unidades",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-81z1k-mdxpz4z0lwjk53.webp"
+    ],
+    precoAtual: 89.90,
+    desconto: 47,
+    nota: 4.9,
+    vendas: "+9 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/5fr7beHB20",
+    detalhes: {
+      tamanhoLabel: "Estoque econômico",
+      tamanho: "Pack fechado com 3 frascos originais de 200ml cada (600ml totais).",
+      materialLabel: "55% Óleos Naturais",
+      material: "Limpa suavemente formando espuma sedosa que hidrata ainda debaixo do chuveiro.",
+      beneficio: "Melhor preço por unidade para não deixar faltar o óleo de banho favorito da NIVEA."
+    }
+  },
+  {
+    id: "kit-6-sabonetes-barra-dove-original-hidratante",
+    nome: "Kit 6 Sabonetes em Barra Hidratantes Dove Original com 1/4 de Creme Hidratante",
+    categoria: "Corpo & Banho",
+    subcategoria: "Banho Cremoso",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/sg-11134201-7rd3l-lul1ihd4zymxd3.webp"
+    ],
+    precoAtual: 24.99,
+    desconto: 45,
+    nota: 4.9,
+    vendas: "+2 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/70MVC6L2PB",
+    detalhes: {
+      tamanhoLabel: "Pack família",
+      tamanho: "Caixa econômica com 6 barras Dove Original de 90g cada.",
+      materialLabel: "1/4 de Creme Hidratante",
+      material: "Agentes de limpeza suaves com pH neutro que não removem a proteção natural da pele.",
+      beneficio: "Indicado até por dermatologistas para banho corporal e limpeza suave no dia a dia."
+    }
+  },
+  {
+    id: "nivea-sabonete-liquido-intimo-suave-250ml",
+    nome: "Sabonete Líquido Íntimo NIVEA Suave com Ácido Lático e Extrato de Camomila 250ml",
+    categoria: "Corpo & Banho",
+    subcategoria: "Higiene Íntima",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820l8-mt59i1yu5cef16.webp"
+    ],
+    precoAtual: 15.82,
+    desconto: 43,
+    nota: 4.9,
+    vendas: "+7 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/9V3qAgxq9S",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco de 250ml ginecologicamente e dermatologicamente testado.",
+      materialLabel: "Equilíbrio do pH",
+      material: "Com Ácido Lático natural e Camomila calmante, livre de corantes e propriedades alcalinas.",
+      beneficio: "Sensação diária de frescor, conforto, proteção e bem-estar."
+    }
+  },
+  {
+    id: "kit-3-desodorantes-herbissimo-clinical-twist-rosa-45g",
+    nome: "Kit 3 Desodorantes Creme Twist Antitranspirante Herbíssimo Clinical 96h 45g",
+    categoria: "Corpo & Banho",
+    subcategoria: "Proteção Clinical 96h",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-7r98o-lz6lnaw6k75t83.webp"
+    ],
+    precoAtual: 19.90,
+    desconto: 41,
+    nota: 4.9,
+    vendas: "+7 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/3Vmd1hkgUr",
+    detalhes: {
+      tamanhoLabel: "Combo 3 unidades",
+      tamanho: "3 embalagens aplicadoras Twist de 45g (gira e aplica direto sem sujar as mãos).",
+      materialLabel: "Fórmula Clinical",
+      material: "Máxima proteção antitranspirante por até 96h com glicerina hidratante.",
+      beneficio: "Alta performance contra suor intenso saindo a apenas R$ 6,63 cada unidade."
+    }
+  },
+  {
+    id: "nivea-creme-hidratante-lata-azul-original-145g",
+    nome: "NIVEA Creme Hidratante Multiuso Tradicional Lata Azul Original 145g",
+    categoria: "Corpo & Banho",
+    subcategoria: "Clássico Multiuso",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-81z1k-meeb6o4j241s19.webp"
+    ],
+    precoAtual: 31.89,
+    desconto: 40,
+    nota: 4.9,
+    vendas: "+7 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/8AYSaCvKx6",
+    detalhes: {
+      tamanhoLabel: "Lata grande",
+      tamanho: "Lata icônica de 145g — o curinga mundial de hidratação intensiva.",
+      materialLabel: "Eucerit + Glicerina + Pantenol",
+      material: "Fórmula ultra-hidratante sem conservantes para rosto, mãos, pés, cotovelos e tatuagens.",
+      beneficio: "Cria barreira protetora poderosa contra ressecamento extremo, frio e atrito."
+    }
+  },
+  {
+    id: "nivea-desodorante-rollon-black-white-invisible-50ml",
+    nome: "Desodorante Roll-On NIVEA Black & White Invisible Clear Antimanchas 48h 50ml",
+    categoria: "Corpo & Banho",
+    subcategoria: "Antimanchas 48h",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820ly-mvvvvipcc1s364.webp"
+    ],
+    precoAtual: 8.90,
+    desconto: 36,
+    nota: 4.9,
+    vendas: "+600 vendidos",
+    linkShopee: "https://s.shopee.com.br/115I36ybM6",
+    detalhes: {
+      tamanhoLabel: "Volume",
+      tamanho: "Frasco roll-on compacto de 50ml sem álcool etílico.",
+      materialLabel: "Proteção 5x",
+      material: "Evita manchas brancas em roupas pretas e manchas amarelas em roupas brancas.",
+      beneficio: "Axilas cuidadas e roupas impecáveis por 48 horas com preço abaixo de R$ 9."
+    }
+  },
+  {
+    id: "kit-viagem-11-pecas-frascos-silicone-cosmeticos-estojo",
+    nome: "Kit Viagem 11 Peças Frascos Porta Shampoo, Creme e Perfume com Nécessaire",
+    categoria: "Acessórios",
+    subcategoria: "Viagem & Academia",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820m9-mv787oplg7pda0.webp"
+    ],
+    precoAtual: 17.99,
+    desconto: 82,
+    nota: 4.9,
+    vendas: "+2 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/2Vu5ppg5Uj",
+    detalhes: {
+      tamanhoLabel: "11 peças inclusas",
+      tamanho: "Frascos pump, spray, flip-top, potinhos para cremes, funil, espátula e estojo.",
+      materialLabel: "Padrão bagagem de mão",
+      material: "Tamanhos aprovados para avião com vedação antivazamento.",
+      beneficio: "Leve seus shampoos e dermocosméticos favoritos sem carregar peso na mala."
+    }
+  },
+  {
+    id: "cilios-volume-formato-yy-olhos-raposa-fadvan",
+    nome: "Extensão de Cílios Fio YY Volume Brasileiro Efeito Fox Eyes — Fadvan Original",
+    categoria: "Acessórios",
+    subcategoria: "Lash & Cílios",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/cn-11134207-820l4-mwi6dhhwatj801.webp"
+    ],
+    precoAtual: 14.99,
+    desconto: 68,
+    nota: 4.9,
+    vendas: "+10 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/3LTCokskKG",
+    detalhes: {
+      tamanhoLabel: "Estojo completo",
+      tamanho: "Bandeja com fileiras de fios tecnológicos em Y de fácil remoção.",
+      materialLabel: "Faux Mink ultraleve",
+      material: "Fibra PBT acetinada super leve e macia com curvatura duradoura.",
+      beneficio: "Entrega o famoso efeito Volume Brasileiro cruzado com agilidade e leveza."
+    }
+  },
+  {
+    id: "organizador-maquiagem-acrilico-grande-giratorio-360",
+    nome: "Organizador Giratório 360° de Acrílico Grande para Maquiagem, Perfumes e Skincare",
+    categoria: "Acessórios",
+    subcategoria: "Bancada & Penteadeira",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820lw-mw8rbu1lvny8f4.webp"
+    ],
+    precoAtual: 34.96,
+    desconto: 65,
+    nota: 4.9,
+    vendas: "+3 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/7pvcBjkEw9",
+    detalhes: {
+      tamanhoLabel: "Giro suave 360°",
+      tamanho: "Torre vertical com prateleiras ajustáveis à altura dos seus frascos e perfumes.",
+      materialLabel: "Acrílico cristal lapidado",
+      material: "Resistente, lavável e com bandeja superior divisória para batons e pincéis.",
+      beneficio: "Organiza dezenas de cosméticos ocupando mínimo espaço na bancada."
+    }
+  },
+  {
+    id: "extensao-cilios-5d-w-volume-egipcio-fadvan",
+    nome: "Extensão de Cílios 5D W Volume Egípcio Faux Mink Macio — Fadvan Profissional",
+    categoria: "Acessórios",
+    subcategoria: "Volume Egípcio",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/cn-11134207-820l4-mwi6bx6xsx71f2.webp"
+    ],
+    precoAtual: 22.25,
+    desconto: 62,
+    nota: 4.9,
+    vendas: "+20 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/907ZZAONGF",
+    detalhes: {
+      tamanhoLabel: "Fios 5D pré-montados",
+      tamanho: "Fans 5D prontos em formato W com base fina que acopla perfeitamente.",
+      materialLabel: "Acabamento natural matte",
+      material: "Espessura 0.07 ultraleve sem aspecto plástico.",
+      beneficio: "Olhar preenchido e volumoso com aplicação rápida e excelente retenção."
+    }
+  },
+  {
+    id: "cilios-posticos-tufinhos-sem-no-autolash-mix",
+    nome: "Estojo Cílios Postiços em Tufinhos Sem Nó Mix 9mm a 14mm Efeito Extensão em Casa",
+    categoria: "Acessórios",
+    subcategoria: "Tufinhos DIY",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134207-820ma-mm0zoiak42yse5.webp"
+    ],
+    precoAtual: 18.98,
+    desconto: 53,
+    nota: 4.9,
+    vendas: "+5 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/1Li8R595gO",
+    detalhes: {
+      tamanhoLabel: "Mix de tamanhos",
+      tamanho: "Tufos sem nó de 9mm a 14mm para montar do canto interno ao gatinho alongado.",
+      materialLabel: "Base invisível",
+      material: "Haste fininha confortável que não pesa na pálpebra nem aparece.",
+      beneficio: "Visual de extensão de salão feita por você mesma em 5 minutos."
+    }
+  },
+  {
+    id: "escova-massageadora-capilar-silicone-banho",
+    nome: "Escova Massageadora Capilar de Silicone para Lavar o Couro Cabeludo e Crescimento",
+    categoria: "Acessórios",
+    subcategoria: "Terapia Capilar",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/sg-11134201-7ra3v-mbcutarzjfc298.webp"
+    ],
+    precoAtual: 10.00,
+    desconto: 51,
+    nota: 4.9,
+    vendas: "+2 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/5Aur0TcoMc",
+    detalhes: {
+      tamanhoLabel: "Pega anatômica",
+      tamanho: "Encaixa entre os dedos sem escorregar durante a aplicação do shampoo.",
+      materialLabel: "Cerdas macias de silicone",
+      material: "Higiênica, à prova d'água e gentil — evita arranhar o couro cabeludo com as unhas.",
+      beneficio: "Estimula a circulação na raiz, potencializa a limpeza e relaxa no banho."
+    }
+  },
+  {
+    id: "depilador-eletrico-facial-2-em-1-usb-sobrancelha-buco",
+    nome: "Aparador e Depilador Facial Elétrico 2 em 1 Recarregável USB Sobrancelha e Buço",
+    categoria: "Acessórios",
+    subcategoria: "Depilação Indolor",
+    imagens: [
+      "https://down-bs-br.img.susercontent.com/br-11134201-820lk-mqy3req2srgn0c.webp"
+    ],
+    precoAtual: 20.59,
+    desconto: 31,
+    nota: 4.9,
+    vendas: "+1 mil vendidos",
+    linkShopee: "https://s.shopee.com.br/6VQEalsxev",
+    detalhes: {
+      tamanhoLabel: "2 cabeças trocáveis",
+      tamanho: "1 ponteira fina de precisão para sobrancelhas + 1 ponteira circular para buço e rosto.",
+      materialLabel: "Recarregável USB + Luz LED",
+      material: "Design discreto formato batom com lâmina hipoalergênica protegida que não corta a pele.",
+      beneficio: "Remove pelinhos sem dor, sem vermelhidão e sem precisar de cera ou linha."
+    }
   }
 ];
