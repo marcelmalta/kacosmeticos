@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=22">
+  <link rel="stylesheet" href="style.css?v=23">
 </head>
 <body>
 
@@ -65,10 +65,12 @@
 
         <div class="header-bottom-bar">
           <div class="quick-shortcuts" id="quickShortcuts" role="group" aria-label="Atalhos rápidos de ofertas">
-            <button type="button" class="shortcut-pill" data-shortcut="desconto50">🔥 +50% OFF</button>
-            <button type="button" class="shortcut-pill" data-shortcut="ate25">💸 Até R$ 25</button>
-            <button type="button" class="shortcut-pill" data-shortcut="ate50">💖 Até R$ 50</button>
-            <button type="button" class="shortcut-pill" data-shortcut="campeoes">🏆 +10 mil vendidos</button>
+            <button type="button" class="shortcut-pill shortcut-pill--flash" data-shortcut="desconto70">⚡ +70% OFF <span class="shortcut-count" data-shortcut-count="desconto70"></span></button>
+            <button type="button" class="shortcut-pill" data-shortcut="desconto50">🔥 +50% OFF <span class="shortcut-count" data-shortcut-count="desconto50"></span></button>
+            <button type="button" class="shortcut-pill" data-shortcut="ate15">💸 Até R$ 15 <span class="shortcut-count" data-shortcut-count="ate15"></span></button>
+            <button type="button" class="shortcut-pill" data-shortcut="ate25">💰 Até R$ 25 <span class="shortcut-count" data-shortcut-count="ate25"></span></button>
+            <button type="button" class="shortcut-pill" data-shortcut="ate50">💖 Até R$ 50 <span class="shortcut-count" data-shortcut-count="ate50"></span></button>
+            <button type="button" class="shortcut-pill" data-shortcut="campeoes">🏆 +10 mil <span class="shortcut-count" data-shortcut-count="campeoes"></span></button>
             <button type="button" class="shortcut-pill shortcut-pill--surprise" id="surpriseDealBtn" title="Abrir um achadinho campeão aleatório">🎲 Surpresa</button>
             <button type="button" class="shortcut-pill shortcut-pill--clear" id="shortcutClearBtn" hidden>✨ Limpar</button>
           </div>
@@ -99,26 +101,33 @@
 
   <main class="main-content">
     <div class="container">
-      <!-- Filtros rápidos visuais em 1 toque + barra compacta -->
+      <!-- Filtros rápidos visuais em 1 toque + subcategorias dinâmicas + barra compacta -->
       <section class="filters-section" aria-label="Filtros e ordenação">
         <div class="discovery-rail" id="discoveryRail" role="tablist" aria-label="Navegação rápida por categoria de beleza">
-          <button type="button" class="rail-pill is-active" data-rail="todos">✨ Todos</button>
-          <button type="button" class="rail-pill" data-rail="cat:Maquiagem">💄 Maquiagem</button>
-          <button type="button" class="rail-pill" data-rail="cat:Skincare">🧴 Skincare</button>
-          <button type="button" class="rail-pill" data-rail="cat:Cabelos">💇‍♀️ Cabelos</button>
-          <button type="button" class="rail-pill" data-rail="cat:Perfumaria">🌸 Perfumaria</button>
-          <button type="button" class="rail-pill" data-rail="cat:Corpo & Banho">🛁 Corpo & Banho</button>
-          <button type="button" class="rail-pill" data-rail="cat:Acessórios">💅 Acessórios</button>
+          <button type="button" class="rail-pill is-active" data-rail="todos"><span>✨ Todos</span><span class="rail-num" data-rail-count="todos"></span></button>
+          <button type="button" class="rail-pill rail-pill--new" data-rail="novidades"><span>🆕 Novidades</span><span class="rail-num" data-rail-count="novidades"></span></button>
+          <button type="button" class="rail-pill" data-rail="cat:Maquiagem"><span>💄 Maquiagem</span><span class="rail-num" data-rail-count="cat:Maquiagem"></span></button>
+          <button type="button" class="rail-pill" data-rail="cat:Skincare"><span>🧴 Skincare</span><span class="rail-num" data-rail-count="cat:Skincare"></span></button>
+          <button type="button" class="rail-pill" data-rail="cat:Cabelos"><span>💇‍♀️ Cabelos</span><span class="rail-num" data-rail-count="cat:Cabelos"></span></button>
+          <button type="button" class="rail-pill" data-rail="cat:Perfumaria"><span>🌸 Perfumaria</span><span class="rail-num" data-rail-count="cat:Perfumaria"></span></button>
+          <button type="button" class="rail-pill" data-rail="cat:Corpo & Banho"><span>🛁 Corpo & Banho</span><span class="rail-num" data-rail-count="cat:Corpo & Banho"></span></button>
+          <button type="button" class="rail-pill" data-rail="cat:Acessórios"><span>💅 Acessórios</span><span class="rail-num" data-rail-count="cat:Acessórios"></span></button>
           <button type="button" class="rail-pill rail-pill--fav" data-rail="favoritos" id="favRailBtn">
             <span>❤️ Salvos</span>
             <span id="favCountBadge" class="rail-count" hidden>0</span>
           </button>
         </div>
 
+        <!-- Subcategorias clicáveis dinâmicas (aparece ao escolher uma categoria) -->
+        <div class="subcategories-rail" id="subcategoriesRail" role="group" aria-label="Refinar por subcategoria" hidden></div>
+
+        <!-- Chips de filtros ativos removíveis em 1 toque -->
+        <div class="active-filters-bar" id="activeFiltersBar" aria-label="Filtros ativos" hidden></div>
+
         <div class="results-bar">
           <div class="results-top-row">
             <span id="resultsCount">Carregando achadinhos...</span>
-            <button type="button" id="resetFiltersBtn" class="reset-filters-btn" hidden>Limpar</button>
+            <button type="button" id="resetFiltersBtn" class="reset-filters-btn" hidden>Limpar tudo</button>
           </div>
           <div class="results-controls">
             <select id="categorySelect" class="sort-select" aria-label="Filtrar por categoria">
@@ -132,15 +141,17 @@
             </select>
             <select id="priceSelect" class="sort-select" aria-label="Filtrar por faixa de preço">
               <option value="todos">💸 Preço</option>
-              <option value="20">Até R$ 20</option>
+              <option value="15">Até R$ 15</option>
+              <option value="25">Até R$ 25</option>
               <option value="35">Até R$ 35</option>
               <option value="50">Até R$ 50</option>
               <option value="100">Até R$ 100</option>
             </select>
             <select id="sortSelect" class="sort-select" aria-label="Ordenar achadinhos">
-              <option value="desconto">🔥 Desconto</option>
+              <option value="desconto">🔥 Maior Desconto</option>
               <option value="preco">💰 Menor Preço</option>
-              <option value="vendas">⭐ Vendidos</option>
+              <option value="vendas">⭐ Mais Vendidos</option>
+              <option value="recentes">🆕 Mais Recentes</option>
             </select>
           </div>
         </div>
@@ -165,6 +176,15 @@
 
         <div id="catalogGridHeading" class="catalog-grid-heading" hidden>✨ Mais achadinhos de cosméticos</div>
         <div id="productsGrid" class="products-grid"></div>
+
+        <!-- Histórico persistente de Vistos Recentemente (localStorage zero-cadastro) -->
+        <section id="recentlyViewedSection" class="recently-viewed-section" aria-label="Produtos vistos recentemente" hidden>
+          <div class="recently-viewed-header">
+            <span class="recently-viewed-title">👀 Vistos recentemente por você</span>
+            <button type="button" id="clearRecentBtn" class="recently-clear-btn">Limpar histórico</button>
+          </div>
+          <div id="recentlyViewedTrack" class="recently-viewed-track"></div>
+        </section>
 
         <div id="emptyState" class="empty-state" hidden>
           <div class="empty-emoji" aria-hidden="true">💄</div>
@@ -532,10 +552,49 @@
       }
 
       const FAV_STORAGE_KEY = "kacosmeticos_favs_v1";
+      const RECENT_STORAGE_KEY = "kacosmeticos_recent_v1";
+      const NEW_FALLBACK_COUNT = 14;
 
-      function carregarFavoritos() {
+      // Índice original e detecção inteligente de produtos novos (adicionadoEm <= 7 dias ou últimos cadastrados)
+      const indiceOriginalMap = {};
+      const idsNovosAutomaticos = {};
+      (function mapearIndicesENovos() {
+        const hojeMs = Date.now();
+        const seteDiasMs = 7 * 24 * 60 * 60 * 1000;
+        let algumComDataRecente = false;
+
+        listaProdutos.forEach(function (item, idx) {
+          if (!item || !item.id) return;
+          indiceOriginalMap[item.id] = idx;
+          if (item.novo === true) {
+            idsNovosAutomaticos[item.id] = true;
+            algumComDataRecente = true;
+          } else if (typeof item.adicionadoEm === "string" && /^\d{4}-\d{2}-\d{2}$/.test(item.adicionadoEm.trim())) {
+            const dt = Date.parse(item.adicionadoEm.trim() + "T12:00:00");
+            if (!Number.isNaN(dt) && dt <= hojeMs + 86400000 && (hojeMs - dt) <= seteDiasMs) {
+              idsNovosAutomaticos[item.id] = true;
+              algumComDataRecente = true;
+            }
+          }
+        });
+
+        if (!algumComDataRecente && listaProdutos.length > 0) {
+          const inicio = Math.max(0, listaProdutos.length - NEW_FALLBACK_COUNT);
+          for (let i = inicio; i < listaProdutos.length; i++) {
+            if (listaProdutos[i] && listaProdutos[i].id) {
+              idsNovosAutomaticos[listaProdutos[i].id] = true;
+            }
+          }
+        }
+      })();
+
+      function ehProdutoNovo(produto) {
+        return Boolean(produto && produto.id && idsNovosAutomaticos[produto.id]);
+      }
+
+      function carregarListaStorage(chave) {
         try {
-          const bruto = window.localStorage.getItem(FAV_STORAGE_KEY);
+          const bruto = window.localStorage.getItem(chave);
           if (!bruto) return [];
           const arr = JSON.parse(bruto);
           if (!Array.isArray(arr)) return [];
@@ -547,18 +606,56 @@
         }
       }
 
+      function carregarFavoritos() {
+        return carregarListaStorage(FAV_STORAGE_KEY);
+      }
+
+      function carregarRecentes() {
+        return carregarListaStorage(RECENT_STORAGE_KEY).slice(0, 12);
+      }
+
+      // Disparo opcional de conversão para tráfego pago (Meta Pixel / Google Analytics) no clique rumo à Shopee
+      function rastrearCliqueLoja(produto, oferta, origem) {
+        if (!produto) return;
+        registrarVistoRecente(produto.id);
+        try {
+          if (typeof window.fbq === "function") {
+            window.fbq("track", "InitiateCheckout", {
+              content_ids: [produto.id],
+              content_name: produto.nome,
+              content_category: produto.categoria,
+              value: Number(oferta && oferta.preco) || Number(produto.precoAtual) || 0,
+              currency: "BRL"
+            });
+          }
+          if (typeof window.gtag === "function") {
+            window.gtag("event", "select_item", {
+              item_list_name: origem || "vitrine",
+              items: [{ item_id: produto.id, item_name: produto.nome, item_category: produto.categoria, price: Number(produto.precoAtual) || 0 }]
+            });
+          }
+        } catch (err) {
+          // Ignora bloqueadores de script externos
+        }
+      }
+
       const state = {
         categoria: "todas",
+        subcategoria: "todas",
         faixaPreco: "todos",
         loja: "todas",
         busca: "",
+        desconto70: false,
         desconto50: false,
+        ate15: false,
         ate25: false,
         ate50: false,
         campeoes: false,
         soComparativo: false,
+        apenasNovidades: false,
         apenasFavoritos: false,
         favoritos: carregarFavoritos(),
+        recentes: carregarRecentes(),
         ordenadosAtuais: [],
         ordenacao: "desconto",
         carrosselPausado: false,
@@ -573,6 +670,9 @@
         hotDealsSection: document.getElementById("hotDealsSection"),
         hotDealsTracks: document.getElementById("hotDealsTracks"),
         catalogGridHeading: document.getElementById("catalogGridHeading"),
+        recentlyViewedSection: document.getElementById("recentlyViewedSection"),
+        recentlyViewedTrack: document.getElementById("recentlyViewedTrack"),
+        clearRecentBtn: document.getElementById("clearRecentBtn"),
         emptyState: document.getElementById("emptyState"),
         emptySuggestions: document.getElementById("emptySuggestions"),
         resultsCount: document.getElementById("resultsCount"),
@@ -587,6 +687,8 @@
         surpriseDealBtn: document.getElementById("surpriseDealBtn"),
         shortcutClearBtn: document.getElementById("shortcutClearBtn"),
         discoveryRail: document.getElementById("discoveryRail"),
+        subcategoriesRail: document.getElementById("subcategoriesRail"),
+        activeFiltersBar: document.getElementById("activeFiltersBar"),
         favRailBtn: document.getElementById("favRailBtn"),
         favCountBadge: document.getElementById("favCountBadge"),
         categorySelect: document.getElementById("categorySelect"),
@@ -672,7 +774,9 @@
           let ativo = false;
           if (alvo === "favoritos") {
             ativo = state.apenasFavoritos;
-          } else if (!state.apenasFavoritos) {
+          } else if (alvo === "novidades") {
+            ativo = state.apenasNovidades && !state.apenasFavoritos;
+          } else if (!state.apenasFavoritos && !state.apenasNovidades) {
             if (alvo === "todos") {
               ativo = state.categoria === "todas";
             } else if (alvo.indexOf("cat:") === 0) {
@@ -682,6 +786,45 @@
           pill.classList.toggle("is-active", ativo);
           pill.setAttribute("aria-selected", ativo ? "true" : "false");
         });
+      }
+
+      function salvarRecentes() {
+        try {
+          window.localStorage.setItem(RECENT_STORAGE_KEY, JSON.stringify(state.recentes));
+        } catch (err) {
+          // Navegação privada sem storage persistente
+        }
+      }
+
+      function registrarVistoRecente(produtoId) {
+        if (!produtoId) return;
+        const filtrados = state.recentes.filter(function (id) { return id !== produtoId; });
+        filtrados.unshift(produtoId);
+        state.recentes = filtrados.slice(0, 12);
+        salvarRecentes();
+        renderizarVistosRecentemente();
+      }
+
+      function renderizarVistosRecentemente() {
+        if (!els.recentlyViewedSection || !els.recentlyViewedTrack) return;
+        const mapaPorId = {};
+        listaProdutos.forEach(function (p) { if (p && p.id) mapaPorId[p.id] = p; });
+        const itens = state.recentes
+          .map(function (id) { return mapaPorId[id]; })
+          .filter(Boolean);
+
+        els.recentlyViewedTrack.innerHTML = "";
+        if (itens.length === 0) {
+          els.recentlyViewedSection.hidden = true;
+          return;
+        }
+
+        els.recentlyViewedSection.hidden = false;
+        const frag = document.createDocumentFragment();
+        itens.forEach(function (produto) {
+          frag.appendChild(criarCard(produto, { isClone: true }));
+        });
+        els.recentlyViewedTrack.appendChild(frag);
       }
 
       let toastTimer = null;
@@ -903,6 +1046,12 @@
 
       function ordenarProdutos(lista) {
         return lista.slice().sort(function (a, b) {
+          if (state.ordenacao === "recentes") {
+            const dtA = typeof a.adicionadoEm === "string" ? a.adicionadoEm : "";
+            const dtB = typeof b.adicionadoEm === "string" ? b.adicionadoEm : "";
+            if (dtA !== dtB) return dtB.localeCompare(dtA);
+            return (indiceOriginalMap[b.id] || 0) - (indiceOriginalMap[a.id] || 0);
+          }
           if (state.ordenacao === "preco") {
             const diffPreco = obterMenorPreco(a) - obterMenorPreco(b);
             return diffPreco !== 0 ? diffPreco : calcularDesconto(b) - calcularDesconto(a);
@@ -920,77 +1069,285 @@
         });
       }
 
-      function filtrarProdutos() {
-        const termo = normalizarTexto(state.busca.trim());
-        const termos = termo ? termo.split(/\s+/).filter(Boolean) : [];
+      function produtoPassaBuscaTexto(produto, termos, ofertas) {
+        if (termos.length === 0) return true;
+        const nomesLojas = ofertas.map(function (oferta) {
+          return obterLojaInfo(oferta.loja).nome;
+        }).join(" ");
+
+        const catInfo = obterCategoriaInfo(produto);
+        const baseCrua = normalizarTexto([
+          produto.nome,
+          produto.categoria,
+          produto.subcategoria,
+          produto.marca,
+          catInfo.label,
+          catInfo.subtag,
+          nomesLojas,
+          produto.detalhes && (produto.detalhes.tamanho || produto.detalhes.volume),
+          produto.detalhes && (produto.detalhes.material || produto.detalhes.indicacao),
+          produto.detalhes && produto.detalhes.beneficio
+        ].join(" "));
+
+        let extras = "";
+        if (produto.categoria === "Maquiagem") {
+          extras += " make maquiagem beleza rosto";
+        } else if (produto.categoria === "Skincare") {
+          extras += " pele rosto facial cuidado skincare";
+        } else if (produto.categoria === "Cabelos") {
+          extras += " cabelo cabelos capilar fios madeixas";
+        } else if (produto.categoria === "Perfumaria") {
+          extras += " perfume cheiro fragrancia colonia splash";
+        } else if (produto.categoria === "Corpo & Banho") {
+          extras += " corporal banho hidratante pele corpo";
+        } else if (produto.categoria === "Acessórios") {
+          extras += " pincel esponja unha manicure necessaria";
+        }
+
+        const textoBusca = baseCrua + extras;
+
+        return termos.every(function (palavra) {
+          if (textoBusca.indexOf(palavra) !== -1) return true;
+          if (palavra.length > 3 && palavra.slice(-1) === "s") {
+            return textoBusca.indexOf(palavra.slice(0, -1)) !== -1;
+          }
+          return false;
+        });
+      }
+
+      function produtoPassaFiltrosGerais(produto, ignorar) {
+        const ign = ignorar || {};
+        if (!ign.favoritos && state.apenasFavoritos && !ehFavorito(produto.id)) return false;
+        if (!ign.novidades && state.apenasNovidades && !ehProdutoNovo(produto)) return false;
+        if (!ign.categoria && state.categoria !== "todas" && produto.categoria !== state.categoria) return false;
+        if (!ign.subcategoria && state.subcategoria !== "todas" && (produto.subcategoria || "") !== state.subcategoria) return false;
+
+        const ofertas = obterOfertasProduto(produto);
+        if ((state.loja === "comparativo" || state.soComparativo) && ofertas.length < 2) return false;
+        if (state.loja !== "todas" && state.loja !== "comparativo") {
+          const temLoja = ofertas.some(function (oferta) { return oferta.loja === state.loja; });
+          if (!temLoja) return false;
+        }
+
+        const menorPreco = obterMenorPreco(produto);
+        const desc = calcularDesconto(produto);
         const tetoPrecoSelect = state.faixaPreco !== "todos" ? Number(state.faixaPreco) : 0;
 
+        if (!ign.faixaPreco && tetoPrecoSelect > 0 && menorPreco > tetoPrecoSelect) return false;
+        if (!ign.desconto70 && state.desconto70 && desc < 70) return false;
+        if (!ign.desconto50 && state.desconto50 && desc < 50) return false;
+        if (!ign.ate15 && state.ate15 && menorPreco > 15) return false;
+        if (!ign.ate25 && state.ate25 && menorPreco > 25) return false;
+        if (!ign.ate50 && state.ate50 && menorPreco > 50) return false;
+        if (!ign.campeoes && state.campeoes && extrairVendasNumericas(produto) < 10000) return false;
+
+        const termo = normalizarTexto(state.busca.trim());
+        const termos = termo ? termo.split(/\s+/).filter(Boolean) : [];
+        return produtoPassaBuscaTexto(produto, termos, ofertas);
+      }
+
+      function filtrarProdutos() {
         return listaProdutos.filter(function (produto) {
-          if (state.apenasFavoritos && !ehFavorito(produto.id)) return false;
-
-          const bateCategoria = state.categoria === "todas" || produto.categoria === state.categoria;
-          if (!bateCategoria) return false;
-
-          const ofertas = obterOfertasProduto(produto);
-          if ((state.loja === "comparativo" || state.soComparativo) && ofertas.length < 2) return false;
-          if (state.loja !== "todas" && state.loja !== "comparativo") {
-            const temLoja = ofertas.some(function (oferta) {
-              return oferta.loja === state.loja;
-            });
-            if (!temLoja) return false;
-          }
-
-          const menorPreco = obterMenorPreco(produto);
-          if (tetoPrecoSelect > 0 && menorPreco > tetoPrecoSelect) return false;
-          if (state.desconto50 && calcularDesconto(produto) < 50) return false;
-          if (state.ate25 && menorPreco > 25) return false;
-          if (state.ate50 && menorPreco > 50) return false;
-          if (state.campeoes && extrairVendasNumericas(produto) < 10000) return false;
-          if (termos.length === 0) return true;
-
-          const nomesLojas = ofertas.map(function (oferta) {
-            return obterLojaInfo(oferta.loja).nome;
-          }).join(" ");
-
-          const catInfo = obterCategoriaInfo(produto);
-          const baseCrua = normalizarTexto([
-            produto.nome,
-            produto.categoria,
-            produto.subcategoria,
-            produto.marca,
-            catInfo.label,
-            catInfo.subtag,
-            nomesLojas,
-            produto.detalhes && (produto.detalhes.tamanho || produto.detalhes.volume),
-            produto.detalhes && (produto.detalhes.material || produto.detalhes.indicacao),
-            produto.detalhes && produto.detalhes.beneficio
-          ].join(" "));
-
-          let extras = "";
-          if (produto.categoria === "Maquiagem") {
-            extras += " make maquiagem beleza rosto";
-          } else if (produto.categoria === "Skincare") {
-            extras += " pele rosto facial cuidado skincare";
-          } else if (produto.categoria === "Cabelos") {
-            extras += " cabelo cabelos capilar fios madeixas";
-          } else if (produto.categoria === "Perfumaria") {
-            extras += " perfume cheiro fragrancia colonia splash";
-          } else if (produto.categoria === "Corpo & Banho") {
-            extras += " corporal banho hidratante pele corpo";
-          } else if (produto.categoria === "Acessórios") {
-            extras += " pincel esponja unha manicure necessaria";
-          }
-
-          const textoBusca = baseCrua + extras;
-
-          return termos.every(function (palavra) {
-            if (textoBusca.indexOf(palavra) !== -1) return true;
-            if (palavra.length > 3 && palavra.slice(-1) === "s") {
-              return textoBusca.indexOf(palavra.slice(0, -1)) !== -1;
-            }
-            return false;
-          });
+          return produtoPassaFiltrosGerais(produto);
         });
+      }
+
+      function atualizarContadoresDinamicos() {
+        // 1. Contadores de categorias e novidades no trilho principal
+        if (els.discoveryRail) {
+          const baseParaCategorias = listaProdutos.filter(function (p) {
+            return produtoPassaFiltrosGerais(p, { categoria: true, subcategoria: true, novidades: true, favoritos: true });
+          });
+
+          const contagensCat = { todos: baseParaCategorias.length, novidades: 0 };
+          baseParaCategorias.forEach(function (p) {
+            if (ehProdutoNovo(p)) contagensCat.novidades++;
+            const chave = "cat:" + p.categoria;
+            contagensCat[chave] = (contagensCat[chave] || 0) + 1;
+          });
+
+          els.discoveryRail.querySelectorAll("[data-rail-count]").forEach(function (badge) {
+            const alvo = badge.getAttribute("data-rail-count") || "";
+            const qtd = contagensCat[alvo] || 0;
+            badge.textContent = String(qtd);
+            const pill = badge.closest(".rail-pill");
+            if (pill && alvo !== "todos") {
+              pill.classList.toggle("is-empty-cat", qtd === 0);
+            }
+          });
+        }
+
+        // 2. Contadores nos atalhos rápidos do topo (+70% OFF, +50% OFF, preços e campeões)
+        if (els.quickShortcuts) {
+          const regrasAtalho = {
+            desconto70: function (p) { return calcularDesconto(p) >= 70; },
+            desconto50: function (p) { return calcularDesconto(p) >= 50; },
+            ate15: function (p) { return obterMenorPreco(p) <= 15; },
+            ate25: function (p) { return obterMenorPreco(p) <= 25; },
+            ate50: function (p) { return obterMenorPreco(p) <= 50; },
+            campeoes: function (p) { return extrairVendasNumericas(p) >= 10000; }
+          };
+
+          els.quickShortcuts.querySelectorAll("[data-shortcut-count]").forEach(function (el) {
+            const chave = el.getAttribute("data-shortcut-count");
+            const fn = regrasAtalho[chave];
+            if (!fn) return;
+            const ign = { desconto70: false, desconto50: false, ate15: false, ate25: false, ate50: false, campeoes: false };
+            if (chave === "desconto70" || chave === "desconto50") {
+              ign.desconto70 = true;
+              ign.desconto50 = true;
+            } else if (chave === "ate15" || chave === "ate25" || chave === "ate50") {
+              ign.ate15 = true;
+              ign.ate25 = true;
+              ign.ate50 = true;
+            } else {
+              ign[chave] = true;
+            }
+            const qtd = listaProdutos.filter(function (p) {
+              return produtoPassaFiltrosGerais(p, ign) && fn(p);
+            }).length;
+            el.textContent = "(" + qtd + ")";
+          });
+        }
+      }
+
+      function renderizarSubcategoriasUI() {
+        if (!els.subcategoriesRail) return;
+        if (state.categoria === "todas" || state.apenasFavoritos || state.apenasNovidades) {
+          els.subcategoriesRail.hidden = true;
+          els.subcategoriesRail.innerHTML = "";
+          return;
+        }
+
+        const baseCat = listaProdutos.filter(function (p) {
+          return produtoPassaFiltrosGerais(p, { subcategoria: true });
+        });
+
+        const mapaSub = {};
+        baseCat.forEach(function (p) {
+          const sub = (p.subcategoria || "").trim();
+          if (!sub) return;
+          mapaSub[sub] = (mapaSub[sub] || 0) + 1;
+        });
+
+        const subsOrdenadas = Object.keys(mapaSub).sort(function (a, b) {
+          return mapaSub[b] - mapaSub[a] || a.localeCompare(b, "pt-BR");
+        });
+
+        if (subsOrdenadas.length <= 1) {
+          els.subcategoriesRail.hidden = true;
+          els.subcategoriesRail.innerHTML = "";
+          return;
+        }
+
+        els.subcategoriesRail.innerHTML = "";
+        const frag = document.createDocumentFragment();
+
+        const btnTodas = document.createElement("button");
+        btnTodas.type = "button";
+        btnTodas.className = "subcat-chip" + (state.subcategoria === "todas" ? " is-active" : "");
+        btnTodas.dataset.subcat = "todas";
+        btnTodas.textContent = "Todas em " + state.categoria + " (" + baseCat.length + ")";
+        frag.appendChild(btnTodas);
+
+        subsOrdenadas.forEach(function (subNome) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "subcat-chip" + (state.subcategoria === subNome ? " is-active" : "");
+          btn.dataset.subcat = subNome;
+          btn.textContent = subNome + " (" + mapaSub[subNome] + ")";
+          frag.appendChild(btn);
+        });
+
+        els.subcategoriesRail.appendChild(frag);
+        els.subcategoriesRail.hidden = false;
+      }
+
+      function renderizarChipsFiltrosAtivos() {
+        if (!els.activeFiltersBar) return;
+        const chips = [];
+
+        if (state.apenasFavoritos) {
+          chips.push({ label: "❤️ Salvos", clear: function () { state.apenasFavoritos = false; } });
+        }
+        if (state.apenasNovidades) {
+          chips.push({ label: "🆕 Novidades", clear: function () { state.apenasNovidades = false; } });
+        }
+        if (state.categoria !== "todas") {
+          chips.push({
+            label: "🏷️ " + state.categoria,
+            clear: function () { state.categoria = "todas"; state.subcategoria = "todas"; els.categorySelect.value = "todas"; }
+          });
+        }
+        if (state.subcategoria !== "todas") {
+          chips.push({ label: "↳ " + state.subcategoria, clear: function () { state.subcategoria = "todas"; } });
+        }
+        if (state.desconto70) {
+          chips.push({ label: "⚡ +70% OFF", clear: function () { state.desconto70 = false; } });
+        }
+        if (state.desconto50) {
+          chips.push({ label: "🔥 +50% OFF", clear: function () { state.desconto50 = false; } });
+        }
+        if (state.ate15) {
+          chips.push({ label: "💸 Até R$ 15", clear: function () { state.ate15 = false; } });
+        }
+        if (state.ate25) {
+          chips.push({ label: "💰 Até R$ 25", clear: function () { state.ate25 = false; } });
+        }
+        if (state.ate50) {
+          chips.push({ label: "💖 Até R$ 50", clear: function () { state.ate50 = false; } });
+        }
+        if (state.faixaPreco !== "todos") {
+          chips.push({
+            label: "💸 Até R$ " + state.faixaPreco,
+            clear: function () { state.faixaPreco = "todos"; if (els.priceSelect) els.priceSelect.value = "todos"; }
+          });
+        }
+        if (state.campeoes) {
+          chips.push({ label: "🏆 +10 mil vendidos", clear: function () { state.campeoes = false; } });
+        }
+        if (state.busca.trim() !== "") {
+          chips.push({
+            label: '🔍 "' + state.busca.trim() + '"',
+            clear: function () {
+              state.busca = "";
+              els.searchInput.value = "";
+              els.clearSearchBtn.hidden = true;
+              if (els.searchKbdHint) els.searchKbdHint.hidden = false;
+            }
+          });
+        }
+
+        els.activeFiltersBar.innerHTML = "";
+        if (chips.length === 0) {
+          els.activeFiltersBar.hidden = true;
+          return;
+        }
+
+        const frag = document.createDocumentFragment();
+        chips.forEach(function (c) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "active-filter-tag";
+          btn.title = "Remover filtro " + c.label;
+          btn.innerHTML = "";
+          const spanTxt = document.createElement("span");
+          spanTxt.textContent = c.label;
+          const spanX = document.createElement("span");
+          spanX.className = "active-filter-x";
+          spanX.setAttribute("aria-hidden", "true");
+          spanX.textContent = "×";
+          btn.appendChild(spanTxt);
+          btn.appendChild(spanX);
+          btn.addEventListener("click", function () {
+            c.clear();
+            renderizarVitrine();
+          });
+          frag.appendChild(btn);
+        });
+
+        els.activeFiltersBar.appendChild(frag);
+        els.activeFiltersBar.hidden = false;
       }
 
       function criarCard(produto, opcoes) {
@@ -1067,6 +1424,13 @@
         petBadge.className = "pet-badge card-media-pet " + petInfo.className;
         petBadge.textContent = petInfo.label;
         media.appendChild(petBadge);
+
+        if (ehProdutoNovo(produto) && imagens.length <= 1) {
+          const newBadge = document.createElement("span");
+          newBadge.className = "badge-novo";
+          newBadge.textContent = "✨ Novo";
+          media.appendChild(newBadge);
+        }
 
         const favBtn = document.createElement("button");
         favBtn.type = "button";
@@ -1271,6 +1635,7 @@
 
         buyLink.addEventListener("click", function (event) {
           event.stopPropagation();
+          rastrearCliqueLoja(produto, melhorOferta, "card");
         });
 
         body.appendChild(title);
@@ -1495,14 +1860,18 @@
         els.grid.innerHTML = "";
 
         const filtroAtivo = state.categoria !== "todas"
+          || state.subcategoria !== "todas"
           || state.faixaPreco !== "todos"
           || state.loja !== "todas"
           || state.busca.trim() !== ""
+          || state.desconto70
           || state.desconto50
+          || state.ate15
           || state.ate25
           || state.ate50
           || state.campeoes
           || state.soComparativo
+          || state.apenasNovidades
           || state.apenasFavoritos;
         els.resetFiltersBtn.hidden = !filtroAtivo;
         if (els.shortcutClearBtn) {
@@ -1512,6 +1881,9 @@
         atualizarAtalhosUI();
         atualizarRailUI();
         atualizarFavoritosBadgeUI();
+        atualizarContadoresDinamicos();
+        renderizarSubcategoriasUI();
+        renderizarChipsFiltrosAtivos();
 
         const total = ordenados.length;
         els.resultsCount.textContent = "";
@@ -1761,6 +2133,7 @@
         state.produtoAberto = produto;
         state.modalImagens = imagens;
         state.modalImagemIndex = 0;
+        registrarVistoRecente(produto.id);
 
         sincronizarBotaoFavEl(els.modalFavBtn, ehFavorito(produto.id));
 
@@ -1916,14 +2289,18 @@
 
       function resetarFiltros() {
         state.categoria = "todas";
+        state.subcategoria = "todas";
         state.faixaPreco = "todos";
         state.loja = "todas";
         state.busca = "";
+        state.desconto70 = false;
         state.desconto50 = false;
+        state.ate15 = false;
         state.ate25 = false;
         state.ate50 = false;
         state.campeoes = false;
         state.soComparativo = false;
+        state.apenasNovidades = false;
         state.apenasFavoritos = false;
         state.ordenacao = "desconto";
         els.searchInput.value = "";
@@ -1989,6 +2366,76 @@
 
       function verificarParametroUrl() {
         const params = new URLSearchParams(window.location.search);
+        let alterouFiltroUrl = false;
+
+        const catParam = params.get("cat");
+        if (catParam) {
+          const catMatch = Object.keys(CATEGORIA_CONFIG).find(function (c) {
+            return normalizarTexto(c) === normalizarTexto(catParam);
+          });
+          if (catMatch) {
+            state.categoria = catMatch;
+            els.categorySelect.value = catMatch;
+            alterouFiltroUrl = true;
+          }
+        }
+
+        const subParam = params.get("sub");
+        if (subParam && state.categoria !== "todas") {
+          const subMatch = listaProdutos.find(function (p) {
+            return p.categoria === state.categoria && normalizarTexto(p.subcategoria) === normalizarTexto(subParam);
+          });
+          if (subMatch && subMatch.subcategoria) {
+            state.subcategoria = subMatch.subcategoria;
+            alterouFiltroUrl = true;
+          }
+        }
+
+        const offParam = Number(params.get("off"));
+        if (offParam >= 70) {
+          state.desconto70 = true;
+          alterouFiltroUrl = true;
+        } else if (offParam >= 50) {
+          state.desconto50 = true;
+          alterouFiltroUrl = true;
+        }
+
+        const ateParam = Number(params.get("ate"));
+        if (ateParam === 15) {
+          state.ate15 = true;
+          alterouFiltroUrl = true;
+        } else if (ateParam === 25) {
+          state.ate25 = true;
+          alterouFiltroUrl = true;
+        } else if (ateParam === 50) {
+          state.ate50 = true;
+          alterouFiltroUrl = true;
+        } else if (ateParam > 0 && els.priceSelect) {
+          state.faixaPreco = String(ateParam);
+          els.priceSelect.value = state.faixaPreco;
+          alterouFiltroUrl = true;
+        }
+
+        if (params.get("novos") === "1") {
+          state.apenasNovidades = true;
+          state.ordenacao = "recentes";
+          els.sortSelect.value = "recentes";
+          alterouFiltroUrl = true;
+        }
+
+        const qParam = params.get("q") || params.get("busca");
+        if (qParam && qParam.trim() !== "") {
+          state.busca = qParam.trim();
+          els.searchInput.value = state.busca;
+          els.clearSearchBtn.hidden = false;
+          if (els.searchKbdHint) els.searchKbdHint.hidden = true;
+          alterouFiltroUrl = true;
+        }
+
+        if (alterouFiltroUrl) {
+          renderizarVitrine();
+        }
+
         const slug = params.get("p");
         if (!slug) return;
 
@@ -2022,13 +2469,20 @@
       // Eventos dos seletores de categoria, preço e ordenação
       els.categorySelect.addEventListener("change", function (event) {
         state.categoria = event.target.value;
+        state.subcategoria = "todas";
         state.apenasFavoritos = false;
+        state.apenasNovidades = false;
         renderizarVitrine();
       });
 
       if (els.priceSelect) {
         els.priceSelect.addEventListener("change", function (event) {
           state.faixaPreco = event.target.value;
+          if (state.faixaPreco !== "todos") {
+            state.ate15 = false;
+            state.ate25 = false;
+            state.ate50 = false;
+          }
           renderizarVitrine();
         });
       }
@@ -2041,16 +2495,51 @@
           const alvo = pill.dataset.rail || "";
           if (alvo === "todos") {
             state.categoria = "todas";
+            state.subcategoria = "todas";
             state.apenasFavoritos = false;
+            state.apenasNovidades = false;
           } else if (alvo === "favoritos") {
             state.apenasFavoritos = !state.apenasFavoritos;
+            if (state.apenasFavoritos) state.apenasNovidades = false;
+          } else if (alvo === "novidades") {
+            state.apenasNovidades = !state.apenasNovidades;
+            if (state.apenasNovidades) {
+              state.apenasFavoritos = false;
+              state.categoria = "todas";
+              state.subcategoria = "todas";
+              state.ordenacao = "recentes";
+              els.sortSelect.value = "recentes";
+            }
           } else if (alvo.indexOf("cat:") === 0) {
             const catNome = alvo.slice(4);
             state.apenasFavoritos = false;
+            state.apenasNovidades = false;
             state.categoria = state.categoria === catNome ? "todas" : catNome;
+            state.subcategoria = "todas";
           }
           els.categorySelect.value = state.categoria;
           renderizarVitrine();
+        });
+      }
+
+      // Clique em subcategorias dinâmicas
+      if (els.subcategoriesRail) {
+        els.subcategoriesRail.addEventListener("click", function (event) {
+          const chip = event.target.closest(".subcat-chip");
+          if (!chip) return;
+          const subAlvo = chip.dataset.subcat || "todas";
+          state.subcategoria = (subAlvo === "todas" || state.subcategoria === subAlvo) ? "todas" : subAlvo;
+          renderizarVitrine();
+        });
+      }
+
+      // Limpar histórico de vistos recentemente
+      if (els.clearRecentBtn) {
+        els.clearRecentBtn.addEventListener("click", function () {
+          state.recentes = [];
+          salvarRecentes();
+          renderizarVistosRecentemente();
+          mostrarToast("Histórico de visualizações limpo");
         });
       }
 
@@ -2072,8 +2561,15 @@
         const chave = btn.dataset.shortcut;
         if (!chave) return;
         const novoValor = !state[chave];
-        if (chave === "ate25" && novoValor) state.ate50 = false;
-        if (chave === "ate50" && novoValor) state.ate25 = false;
+        if (chave === "desconto70" && novoValor) state.desconto50 = false;
+        if (chave === "desconto50" && novoValor) state.desconto70 = false;
+        if ((chave === "ate15" || chave === "ate25" || chave === "ate50") && novoValor) {
+          state.ate15 = false;
+          state.ate25 = false;
+          state.ate50 = false;
+          state.faixaPreco = "todos";
+          if (els.priceSelect) els.priceSelect.value = "todos";
+        }
         state[chave] = novoValor;
         atualizarAtalhosUI();
         renderizarVitrine();
@@ -2086,13 +2582,17 @@
           if (!chip) return;
           const sugestao = chip.dataset.suggest || "";
           state.categoria = "todas";
+          state.subcategoria = "todas";
           state.faixaPreco = "todos";
           state.loja = "todas";
+          state.desconto70 = false;
           state.desconto50 = false;
+          state.ate15 = false;
           state.ate25 = false;
           state.ate50 = false;
           state.campeoes = false;
           state.soComparativo = false;
+          state.apenasNovidades = false;
           state.apenasFavoritos = false;
           state.busca = sugestao;
           els.categorySelect.value = "todas";
@@ -2271,12 +2771,21 @@
         fecharModal({ atualizarUrl: false });
       });
 
+      if (els.modalBuyBtn) {
+        els.modalBuyBtn.addEventListener("click", function () {
+          if (state.produtoAberto) {
+            rastrearCliqueLoja(state.produtoAberto, obterMelhorOferta(state.produtoAberto), "modal");
+          }
+        });
+      }
+
       // Inicialização
       els.totalDealsBadge.textContent = listaProdutos.length + " achadinhos selecionados";
       els.categorySelect.value = state.categoria;
       if (els.priceSelect) els.priceSelect.value = state.faixaPreco;
       els.sortSelect.value = state.ordenacao;
       renderizarVitrine();
+      renderizarVistosRecentemente();
       verificarParametroUrl();
     })();
   </script>
